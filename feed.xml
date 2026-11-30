@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Game Pass: hoy se van 8 juegos y mañana entran The Outlast Trials y Hela</title>
+      <link>https://puntodespawn.com/posts/game-pass-se-van-8-juegos-outlast-trials-hela-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/game-pass-se-van-8-juegos-outlast-trials-hela-diciembre-2026.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Este lunes 30 dejan el servicio Aliens: Dark Descent, Banishers y otros seis. Desde el 1 de diciembre llegan las primeras incorporaciones: qué entra, cuándo y en qué plan.</description>
+      <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>IA contra el cáncer de mama: arrancó un ensayo con casi 700.000 mujeres en el Reino Unido</title>
+      <link>https://puntodespawn.com/posts/nhs-edith-ensayo-ia-mamografias-700000-mujeres-noviembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/nhs-edith-ensayo-ia-mamografias-700000-mujeres-noviembre-2026.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>El sistema de salud británico empezó a sumar participantes a EDITH, que prueba si un especialista asistido por IA puede leer la mayoría de las mamografías en lugar de dos.</description>
+      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Overwatch Temporada 6: vuelve el 6v6 con cola de roles y asoma Hudson, el nuevo DPS</title>
+      <link>https://puntodespawn.com/posts/overwatch-temporada-6-6v6-cola-de-roles-hudson-owcs-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/overwatch-temporada-6-6v6-cola-de-roles-hudson-owcs-diciembre-2026.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Blizzard va a probar el 2-2-2 en Competitivo durante cuatro semanas, con balance propio. Del nuevo héroe habrá novedades en las finales mundiales de la OWCS, que arrancan esta semana.</description>
+      <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
+    </item>
     <item>
       <title>Black Friday en PlayStation y Xbox: Dead Space a USD 6,99 y FF7 Rebirth a USD 7,49</title>
       <link>https://puntodespawn.com/posts/black-friday-playstation-xbox-ofertas-digitales-noviembre-2026.html</link>
@@ -226,30 +250,6 @@
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
       <description>OpenAI lanzó Images 2.6 el 4 de noviembre en ChatGPT, Codex y la API: GIFs a partir de un prompt o una imagen, edición más precisa y dos modelos nuevos para desarrolladores.</description>
       <media:content url="https://images.ctfassets.net/kftzwdyauwt9/6EYvL2y5CLXFr8E1pqoVUK/064e0d73b10087e20967b69ef0a06678/images-2-6-social.png?w=1600&amp;h=900&amp;fit=fill" medium="image"/>
-    </item>
-    <item>
-      <title>Isomorphic Labs asegura que la IA diseñará todos los medicamentos, pero aún no hay ensayos en humanos</title>
-      <link>https://puntodespawn.com/posts/isomorphic-labs-ia-disenara-todos-los-medicamentos-ensayos-humanos-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/isomorphic-labs-ia-disenara-todos-los-medicamentos-ensayos-humanos-noviembre-2026.html</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <description>El presidente de Isomorphic Labs, el spin-off de DeepMind, habló en Bloomberg Tech de su motor IsoDDE y sus alianzas con Novartis, Lilly y J&amp;J. Sus primeros ensayos clínicos siguen sin confirmarse.</description>
-      <media:content url="https://cdn.theneuron.ai/isomorphic-labs-ai-drug-design-human-trials.png" medium="image"/>
-    </item>
-    <item>
-      <title>Epic regala Alien: Isolation y Mark of the Deep la semana que viene</title>
-      <link>https://puntodespawn.com/posts/epic-gratis-alien-isolation-mark-of-the-deep-19-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/epic-gratis-alien-isolation-mark-of-the-deep-19-noviembre-2026.html</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Del 19 al 26 de noviembre, Epic Games Store suma dos juegos gratis: el survival horror de Alien y un souls-like pirata con aire de metroidvania. Hasta el 19 sigue gratis Knightica.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/214490/header.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Google lanza Gemini 4 Hydrogen: más rápido, ya está en la app y en el buscador para todos</title>
-      <link>https://puntodespawn.com/posts/gemini-4-hydrogen-lanzamiento-modelo-default-gratis-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/gemini-4-hydrogen-lanzamiento-modelo-default-gratis-noviembre-2026.html</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Gemini 4 Hydrogen es el nuevo modelo &quot;de todos los días&quot; de Google. Promete tareas 2,5 veces más rápidas que Gemini 3.8 Flash, llega a usuarios gratis y potencia el buscador.</description>
-      <media:content url="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Screenshot-2026-11-12-at-11.48.16-PM.jpg?resize=1200%2C630&amp;ssl=1" medium="image"/>
     </item>
   </channel>
 </rss>

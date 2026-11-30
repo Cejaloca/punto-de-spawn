@@ -1,5 +1,46 @@
 const POSTS = [
   {
+    id: "game-pass-se-van-8-juegos-outlast-trials-hela-diciembre-2026",
+    titulo: "Game Pass: hoy se van 8 juegos y mañana entran The Outlast Trials y Hela",
+    extracto: "Este lunes 30 dejan el servicio Aliens: Dark Descent, Banishers y otros seis. Desde el 1 de diciembre llegan las primeras incorporaciones: qué entra, cuándo y en qué plan.",
+    fecha: '2026-11-30',
+    fechaDisplay: '30 de noviembre de 2026',
+    categoria: 'gaming',
+    tags: ["xbox", "game-pass", "the-outlast-trials", "hela", "diciembre-2026"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/og-default.jpg",
+    logo: true,
+    archivo: 'posts/game-pass-se-van-8-juegos-outlast-trials-hela-diciembre-2026.html'
+  },
+  {
+    id: "nhs-edith-ensayo-ia-mamografias-700000-mujeres-noviembre-2026",
+    titulo: "IA contra el cáncer de mama: arrancó un ensayo con casi 700.000 mujeres en el Reino Unido",
+    extracto: "El sistema de salud británico empezó a sumar participantes a EDITH, que prueba si un especialista asistido por IA puede leer la mayoría de las mamografías en lugar de dos.",
+    fecha: '2026-11-30',
+    fechaDisplay: '30 de noviembre de 2026',
+    categoria: 'biotecnologia',
+    tags: ["inteligencia-artificial", "biotecnologia", "nhs", "edith", "cancer-de-mama", "salud"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/posts/ia.jpg",
+    archivo: 'posts/nhs-edith-ensayo-ia-mamografias-700000-mujeres-noviembre-2026.html'
+  },
+  {
+    id: "overwatch-temporada-6-6v6-cola-de-roles-hudson-owcs-diciembre-2026",
+    titulo: "Overwatch Temporada 6: vuelve el 6v6 con cola de roles y asoma Hudson, el nuevo DPS",
+    extracto: "Blizzard va a probar el 2-2-2 en Competitivo durante cuatro semanas, con balance propio. Del nuevo héroe habrá novedades en las finales mundiales de la OWCS, que arrancan esta semana.",
+    fecha: '2026-11-30',
+    fechaDisplay: '30 de noviembre de 2026',
+    categoria: 'patch-notes',
+    tags: ["overwatch-2", "patch-notes", "blizzard", "temporada-6", "6v6", "hudson", "owcs"],
+    juego: "overwatch-2",
+    juegoDisplay: "Overwatch 2",
+    imagen: "https://puntodespawn.com/images/og-default.jpg",
+    logo: true,
+    archivo: 'posts/overwatch-temporada-6-6v6-cola-de-roles-hudson-owcs-diciembre-2026.html'
+  },
+  {
     id: "black-friday-playstation-xbox-ofertas-digitales-noviembre-2026",
     titulo: "Black Friday en PlayStation y Xbox: Dead Space a USD 6,99 y FF7 Rebirth a USD 7,49",
     extracto: "La PS Store tiene ofertas hasta el lunes 30 y Xbox estira las suyas, en principio, hasta el 2 de diciembre. Elegimos los precios que más rinden y te contamos la letra chica.",
