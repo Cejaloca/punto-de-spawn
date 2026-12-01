@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Anthropic atrasa el entrenamiento de su próximo modelo y OpenAI propone límites a la superinteligencia</title>
+      <link>https://puntodespawn.com/posts/anthropic-atrasa-entrenamiento-modelo-openai-limites-superinteligencia-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/anthropic-atrasa-entrenamiento-modelo-openai-limites-superinteligencia-diciembre-2026.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Anthropic corrió de noviembre a enero el preentrenamiento de su próxima IA para reforzar la seguridad. Qué prometió, qué dijo OpenAI y por qué hay quienes desconfían.</description>
+      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>PS Plus diciembre: desde hoy reclamás Tony Hawk's 3+4, Xenoverse 2 y Amnesia: The Bunker</title>
+      <link>https://puntodespawn.com/posts/ps-plus-essential-diciembre-2026-tony-hawk-xenoverse-2-amnesia-bunker.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/ps-plus-essential-diciembre-2026-tony-hawk-xenoverse-2-amnesia-bunker.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ya rigen los juegos mensuales de PlayStation Plus, con plazo hasta el 4 de enero. Qué trae cada uno, en qué consola y cómo sumarlos a tu biblioteca.</description>
+      <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Hearthstone 37.2: arranca la Temporada 15 de Battlegrounds y hay sobres gratis</title>
+      <link>https://puntodespawn.com/posts/hearthstone-parche-372-battlegrounds-temporada-15-warped-empire-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/hearthstone-parche-372-battlegrounds-temporada-15-warped-empire-diciembre-2026.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>El parche del 1 de diciembre trae Warped Empire, dos héroes, la vuelta de la Timewarped Tavern y un nerf a Goldrinn. Repasamos también el calendario de eventos y regalos.</description>
+      <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
+    </item>
     <item>
       <title>Game Pass: hoy se van 8 juegos y mañana entran The Outlast Trials y Hela</title>
       <link>https://puntodespawn.com/posts/game-pass-se-van-8-juegos-outlast-trials-hela-diciembre-2026.html</link>
@@ -226,30 +250,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
       <description>Google abrió Gemini 4 Carbon el 10 de noviembre a desarrolladores de pago y suscriptores AI Ultra. Llega con un modo /swarm para coordinar agentes y un precio promocional que después se duplica.</description>
       <media:content url="https://media.thenextweb.com/2026/11/google-gemini-4-carbon-crystal-graphic.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>LoL parche 26.23: buffs para Annie, Azir y Ezreal, y nerfs a Master Yi, Syndra y LeBlanc</title>
-      <link>https://puntodespawn.com/posts/lol-parche-2623-annie-azir-ezreal-buffs-master-yi-syndra-nerfs-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/lol-parche-2623-annie-azir-ezreal-buffs-master-yi-syndra-nerfs-noviembre-2026.html</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>El parche 26.23 llega el 18 de noviembre con buffs a diez campeones, nerfs a Master Yi, Syndra y LeBlanc, y un recorte chico al Voltaic Cyclosword.</description>
-      <media:content url="https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Battle_Queen_Annie_97c21b36a3.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Marvel Rivals Temporada 11: llega Nightcrawler, después Dracula, y un modo 18v18 a fin de mes</title>
-      <link>https://puntodespawn.com/posts/marvel-rivals-temporada-11-doomsday-nightcrawler-dracula-calendario-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/marvel-rivals-temporada-11-doomsday-nightcrawler-dracula-calendario-noviembre-2026.html</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <description>La Temporada 11 &quot;Doomsday&quot; arrancó el 13 de noviembre con Nightcrawler como estratega. Repasamos el calendario: Dracula, el mapa Incursion Point, el modo 18v18 y los skins que vienen.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2767030/header.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>ChatGPT Images 2.6: ahora crea GIFs animados y genera imágenes un 50% más rápido</title>
-      <link>https://puntodespawn.com/posts/chatgpt-images-2-6-gifs-mas-rapido-gratis-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/chatgpt-images-2-6-gifs-mas-rapido-gratis-noviembre-2026.html</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI lanzó Images 2.6 el 4 de noviembre en ChatGPT, Codex y la API: GIFs a partir de un prompt o una imagen, edición más precisa y dos modelos nuevos para desarrolladores.</description>
-      <media:content url="https://images.ctfassets.net/kftzwdyauwt9/6EYvL2y5CLXFr8E1pqoVUK/064e0d73b10087e20967b69ef0a06678/images-2-6-social.png?w=1600&amp;h=900&amp;fit=fill" medium="image"/>
     </item>
   </channel>
 </rss>

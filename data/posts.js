@@ -1,5 +1,46 @@
 const POSTS = [
   {
+    id: "anthropic-atrasa-entrenamiento-modelo-openai-limites-superinteligencia-diciembre-2026",
+    titulo: "Anthropic atrasa el entrenamiento de su próximo modelo y OpenAI propone límites a la superinteligencia",
+    extracto: "Anthropic corrió de noviembre a enero el preentrenamiento de su próxima IA para reforzar la seguridad. Qué prometió, qué dijo OpenAI y por qué hay quienes desconfían.",
+    fecha: '2026-12-01',
+    fechaDisplay: '1 de diciembre de 2026',
+    categoria: 'tecnologia',
+    tags: ["inteligencia-artificial", "anthropic", "dario-amodei", "openai", "seguridad-ia", "regulacion"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/posts/ia.jpg",
+    archivo: 'posts/anthropic-atrasa-entrenamiento-modelo-openai-limites-superinteligencia-diciembre-2026.html'
+  },
+  {
+    id: "ps-plus-essential-diciembre-2026-tony-hawk-xenoverse-2-amnesia-bunker",
+    titulo: "PS Plus diciembre: desde hoy reclamás Tony Hawk's 3+4, Xenoverse 2 y Amnesia: The Bunker",
+    extracto: "Ya rigen los juegos mensuales de PlayStation Plus, con plazo hasta el 4 de enero. Qué trae cada uno, en qué consola y cómo sumarlos a tu biblioteca.",
+    fecha: '2026-12-01',
+    fechaDisplay: '1 de diciembre de 2026',
+    categoria: 'ofertas',
+    tags: ["ps-plus", "playstation", "gratis", "ofertas", "tony-hawk", "dragon-ball", "amnesia"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/og-default.jpg",
+    logo: true,
+    archivo: 'posts/ps-plus-essential-diciembre-2026-tony-hawk-xenoverse-2-amnesia-bunker.html'
+  },
+  {
+    id: "hearthstone-parche-372-battlegrounds-temporada-15-warped-empire-diciembre-2026",
+    titulo: "Hearthstone 37.2: arranca la Temporada 15 de Battlegrounds y hay sobres gratis",
+    extracto: "El parche del 1 de diciembre trae Warped Empire, dos héroes, la vuelta de la Timewarped Tavern y un nerf a Goldrinn. Repasamos también el calendario de eventos y regalos.",
+    fecha: '2026-12-01',
+    fechaDisplay: '1 de diciembre de 2026',
+    categoria: 'patch-notes',
+    tags: ["hearthstone", "patch-notes", "battlegrounds", "blizzard", "warped-empire", "gratis"],
+    juego: "hearthstone",
+    juegoDisplay: "Hearthstone",
+    imagen: "https://puntodespawn.com/images/og-default.jpg",
+    logo: true,
+    archivo: 'posts/hearthstone-parche-372-battlegrounds-temporada-15-warped-empire-diciembre-2026.html'
+  },
+  {
     id: "game-pass-se-van-8-juegos-outlast-trials-hela-diciembre-2026",
     titulo: "Game Pass: hoy se van 8 juegos y mañana entran The Outlast Trials y Hela",
     extracto: "Este lunes 30 dejan el servicio Aliens: Dark Descent, Banishers y otros seis. Desde el 1 de diciembre llegan las primeras incorporaciones: qué entra, cuándo y en qué plan.",
