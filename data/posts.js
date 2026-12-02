@@ -1,5 +1,44 @@
 const POSTS = [
   {
+    id: "valorant-parche-1311-tpm-secure-boot-windows-10-warden-buff-diciembre-2026",
+    titulo: "Valorant 13.11: desde el 11 de diciembre, Ascendant+ en Windows 10 necesita TPM y Secure Boot",
+    extracto: "El parche 13.11 sube la cadencia y la penetración de la Warden y avisa un cambio de requisitos en PC: si jugás Ascendant o más en Windows 10, tenés que activar TPM y Secure Boot.",
+    fecha: '2026-12-02',
+    fechaDisplay: '2 de diciembre de 2026',
+    categoria: 'patch-notes',
+    tags: ["valorant", "patch-notes", "warden", "hush", "tpm", "secure-boot", "vanguard"],
+    juego: "valorant",
+    juegoDisplay: "Valorant",
+    imagen: "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/251811e3a630dfc25ed619104f37d072fd18910f-1920x1080.jpg",
+    archivo: 'posts/valorant-parche-1311-tpm-secure-boot-windows-10-warden-buff-diciembre-2026.html'
+  },
+  {
+    id: "prime-gaming-diciembre-2026-jurassic-world-evolution-2-epic-bread-fred-steam-winter-sale",
+    titulo: "Juegos gratis de diciembre: Prime Gaming, el último día de Bread & Fred y la fecha de la Winter Sale de Steam",
+    extracto: "Qué podés reclamar gratis este mes con Prime Gaming y cuándo vence cada uno, cuándo cambia el juego de Epic y desde cuándo arranca la Winter Sale de Steam.",
+    fecha: '2026-12-02',
+    fechaDisplay: '2 de diciembre de 2026',
+    categoria: 'ofertas',
+    tags: ["prime-gaming", "epic-games", "steam", "gratis", "descuentos", "ofertas", "winter-sale"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://cdn.akamai.steamstatic.com/steam/apps/1244460/header.jpg",
+    archivo: 'posts/prime-gaming-diciembre-2026-jurassic-world-evolution-2-epic-bread-fred-steam-winter-sale.html'
+  },
+  {
+    id: "deepmind-cellgemma-modelo-abierto-celulas-cancer-diciembre-2026",
+    titulo: "CellGemma: el modelo abierto de DeepMind que predice cómo responden las células a un tratamiento",
+    extracto: "Google DeepMind lanzó CellGemma, una IA con licencia Apache 2.0 que corre en una GPU de estación de trabajo y simula respuestas celulares a fármacos y edición genética para acelerar la investigación del cáncer.",
+    fecha: '2026-12-02',
+    fechaDisplay: '2 de diciembre de 2026',
+    categoria: 'biotecnologia',
+    tags: ["inteligencia-artificial", "biotecnologia", "google-deepmind", "cellgemma", "cancer", "gemma"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/posts/ia.jpg",
+    archivo: 'posts/deepmind-cellgemma-modelo-abierto-celulas-cancer-diciembre-2026.html'
+  },
+  {
     id: "anthropic-atrasa-entrenamiento-modelo-openai-limites-superinteligencia-diciembre-2026",
     titulo: "Anthropic atrasa el entrenamiento de su próximo modelo y OpenAI propone límites a la superinteligencia",
     extracto: "Anthropic corrió de noviembre a enero el preentrenamiento de su próxima IA para reforzar la seguridad. Qué prometió, qué dijo OpenAI y por qué hay quienes desconfían.",

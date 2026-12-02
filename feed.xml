@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Valorant 13.11: desde el 11 de diciembre, Ascendant+ en Windows 10 necesita TPM y Secure Boot</title>
+      <link>https://puntodespawn.com/posts/valorant-parche-1311-tpm-secure-boot-windows-10-warden-buff-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/valorant-parche-1311-tpm-secure-boot-windows-10-warden-buff-diciembre-2026.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>El parche 13.11 sube la cadencia y la penetración de la Warden y avisa un cambio de requisitos en PC: si jugás Ascendant o más en Windows 10, tenés que activar TPM y Secure Boot.</description>
+      <media:content url="https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/251811e3a630dfc25ed619104f37d072fd18910f-1920x1080.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Juegos gratis de diciembre: Prime Gaming, el último día de Bread &amp; Fred y la fecha de la Winter Sale de Steam</title>
+      <link>https://puntodespawn.com/posts/prime-gaming-diciembre-2026-jurassic-world-evolution-2-epic-bread-fred-steam-winter-sale.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/prime-gaming-diciembre-2026-jurassic-world-evolution-2-epic-bread-fred-steam-winter-sale.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Qué podés reclamar gratis este mes con Prime Gaming y cuándo vence cada uno, cuándo cambia el juego de Epic y desde cuándo arranca la Winter Sale de Steam.</description>
+      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/1244460/header.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>CellGemma: el modelo abierto de DeepMind que predice cómo responden las células a un tratamiento</title>
+      <link>https://puntodespawn.com/posts/deepmind-cellgemma-modelo-abierto-celulas-cancer-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/deepmind-cellgemma-modelo-abierto-celulas-cancer-diciembre-2026.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Google DeepMind lanzó CellGemma, una IA con licencia Apache 2.0 que corre en una GPU de estación de trabajo y simula respuestas celulares a fármacos y edición genética para acelerar la investigación del cáncer.</description>
+      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
+    </item>
     <item>
       <title>Anthropic atrasa el entrenamiento de su próximo modelo y OpenAI propone límites a la superinteligencia</title>
       <link>https://puntodespawn.com/posts/anthropic-atrasa-entrenamiento-modelo-openai-limites-superinteligencia-diciembre-2026.html</link>
@@ -226,30 +250,6 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
       <description>Se anunciaron los nominados de The Game Awards 2026. GTA VI suma 8 nominaciones, Control Resonant y Resident Evil Requiem 6 cada uno, y la ceremonia es el 10 de diciembre.</description>
       <media:content url="https://cdn.thepcenthusiast.com/wp-content/uploads/2026/11/game-of-the-year-2026-nominees.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Steam Black Friday 2026: del 26 al 30 de noviembre, sin Autumn Sale y con nominaciones a los Steam Awards</title>
-      <link>https://puntodespawn.com/posts/steam-black-friday-2026-26-30-noviembre-sin-autumn-sale-steam-awards.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/steam-black-friday-2026-26-30-noviembre-sin-autumn-sale-steam-awards.html</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Steam no tiene una oferta oficial de Black Friday: cada estudio decide su descuento. Te contamos fechas, el cooldown de 30 días, los Steam Awards y cuándo llega el Winter Sale.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/1030300/header.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Anthropic salió de roadshow para su IPO en Nasdaq: acciones de USD 70 a 78 bajo el ticker ANT</title>
-      <link>https://puntodespawn.com/posts/anthropic-ipo-nasdaq-ant-70-78-dolares-roadshow-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/anthropic-ipo-nasdaq-ant-70-78-dolares-roadshow-noviembre-2026.html</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>La empresa detrás de Claude ofrece 825 millones de acciones Clase A y podría juntar hasta USD 64.000 millones. La fecha de cotización todavía no está confirmada.</description>
-      <media:content url="https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91639303-anthropic-stock-update-ipo.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Gemini 4 Carbon ya está disponible: para desarrolladores que pagan y suscriptores Ultra, a USD 2 por millón de tokens</title>
-      <link>https://puntodespawn.com/posts/gemini-4-carbon-disponible-desarrolladores-ultra-swarm-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/gemini-4-carbon-disponible-desarrolladores-ultra-swarm-noviembre-2026.html</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Google abrió Gemini 4 Carbon el 10 de noviembre a desarrolladores de pago y suscriptores AI Ultra. Llega con un modo /swarm para coordinar agentes y un precio promocional que después se duplica.</description>
-      <media:content url="https://media.thenextweb.com/2026/11/google-gemini-4-carbon-crystal-graphic.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
