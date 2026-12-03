@@ -1,5 +1,44 @@
 const POSTS = [
   {
+    id: "arc-raiders-game-pass-sorpresa-ceasefire-pve-diciembre-2026",
+    titulo: "ARC Raiders cayó de sorpresa en Game Pass, y el 8 de diciembre suma PvE permanente",
+    extracto: "Desde hoy se juega con Game Pass Ultimate, Premium y PC. En cinco días llega Ceasefire, una condición de mapa sin peleas contra otros jugadores como foco.",
+    fecha: '2026-12-03',
+    fechaDisplay: '3 de diciembre de 2026',
+    categoria: 'gaming',
+    tags: ["arc-raiders", "game-pass", "xbox", "embark", "pve", "extraction-shooter"],
+    juego: "arc-raiders",
+    juegoDisplay: "ARC Raiders",
+    imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
+    archivo: 'posts/arc-raiders-game-pass-sorpresa-ceasefire-pve-diciembre-2026.html'
+  },
+  {
+    id: "epic-gratis-strange-antiquities-3-diciembre-2026",
+    titulo: "Epic regala Strange Antiquities desde hoy: tenés hasta el 10 de diciembre",
+    extracto: "A las 13:00 de Argentina cambia el juego gratis de Epic: llega un puzzle de misterio en una tienda de ocultismo. Además, último día de ARC Raiders al 50% en Steam.",
+    fecha: '2026-12-03',
+    fechaDisplay: '3 de diciembre de 2026',
+    categoria: 'ofertas',
+    tags: ["epic-games", "steam", "prime-gaming", "gratis", "descuentos", "ofertas", "strange-antiquities"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/7ae4a67e90472e7324a7c32ad2ac1dad14bea103/header.jpg?t=1794848784",
+    archivo: 'posts/epic-gratis-strange-antiquities-3-diciembre-2026.html'
+  },
+  {
+    id: "character-ai-subasta-smirks-and-pangs-chats-usuarios-diciembre-2026",
+    titulo: "Character.AI ya tiene comprador: qué pasa con tus chats",
+    extracto: "Una empresa casi desconocida ganó la subasta de la plataforma con una oferta de más de USD 32 millones. Los menores quedan afuera del traspaso y la justicia decide la semana que viene.",
+    fecha: '2026-12-03',
+    fechaDisplay: '3 de diciembre de 2026',
+    categoria: 'tecnologia',
+    tags: ["inteligencia-artificial", "character-ai", "privacidad", "chatbots", "disney"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/posts/ia.jpg",
+    archivo: 'posts/character-ai-subasta-smirks-and-pangs-chats-usuarios-diciembre-2026.html'
+  },
+  {
     id: "valorant-parche-1311-tpm-secure-boot-windows-10-warden-buff-diciembre-2026",
     titulo: "Valorant 13.11: desde el 11 de diciembre, Ascendant+ en Windows 10 necesita TPM y Secure Boot",
     extracto: "El parche 13.11 sube la cadencia y la penetración de la Warden y avisa un cambio de requisitos en PC: si jugás Ascendant o más en Windows 10, tenés que activar TPM y Secure Boot.",
