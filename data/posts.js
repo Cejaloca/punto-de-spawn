@@ -1,5 +1,31 @@
 const POSTS = [
   {
+    id: "nsa-ia-cifrado-poscuantico-bitcoin-alerta-diciembre-2026",
+    titulo: "La NSA pide apurar el cambio de cifrado por avances de la IA: qué significa para vos",
+    extracto: "La agencia de EE.UU. habla de una amenaza significativa para parte de la criptografía actual, aunque aclara que no es inmediata ni generalizada. Bitcoin lo sintió fuerte.",
+    fecha: '2026-12-04',
+    fechaDisplay: '4 de diciembre de 2026',
+    categoria: 'tecnologia',
+    tags: ["inteligencia-artificial", "ciberseguridad", "cifrado", "nsa", "bitcoin", "anthropic"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/posts/ia.jpg",
+    archivo: 'posts/nsa-ia-cifrado-poscuantico-bitcoin-alerta-diciembre-2026.html'
+  },
+  {
+    id: "path-of-exile-2-version-1-0-gratis-11-diciembre-2026",
+    titulo: "Path of Exile 2 pasa a ser gratis el 11 de diciembre con la versión 1.0",
+    extracto: "El ARPG de Grinding Gear Games sale del acceso anticipado, suma las clases Duelist y Shadow y completa la campaña. Si te registrás antes, hay cosméticos de regalo.",
+    fecha: '2026-12-04',
+    fechaDisplay: '4 de diciembre de 2026',
+    categoria: 'gaming',
+    tags: ["path-of-exile-2", "free-to-play", "arpg", "grinding-gear-games", "lanzamientos"],
+    juego: "path-of-exile-2",
+    juegoDisplay: "Path of Exile 2",
+    imagen: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1795039854",
+    archivo: 'posts/path-of-exile-2-version-1-0-gratis-11-diciembre-2026.html'
+  },
+  {
     id: "arc-raiders-game-pass-sorpresa-ceasefire-pve-diciembre-2026",
     titulo: "ARC Raiders cayó de sorpresa en Game Pass, y el 8 de diciembre suma PvE permanente",
     extracto: "Desde hoy se juega con Game Pass Ultimate, Premium y PC. En cinco días llega Ceasefire, una condición de mapa sin peleas contra otros jugadores como foco.",
