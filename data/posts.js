@@ -1,5 +1,44 @@
 const POSTS = [
   {
+    id: "game-awards-2026-horario-argentina-donde-ver-gta-6-witcher-spyro-diciembre-2026",
+    titulo: "The Game Awards 2026: horario en Argentina, dónde verlo y qué está confirmado",
+    extracto: "La gala es el jueves 10 de diciembre a las 21:30 de Argentina. GTA VI tendrá una presentación musical especial, Spyro vuelve a aparecer y CD Projekt RED tiró una pista de The Witcher.",
+    fecha: '2026-12-07',
+    fechaDisplay: '7 de diciembre de 2026',
+    categoria: 'gaming',
+    tags: ["the-game-awards", "goty", "gta-6", "the-witcher-4", "spyro", "eventos"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://assets.thegameawards.com/2026/08/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp",
+    archivo: 'posts/game-awards-2026-horario-argentina-donde-ver-gta-6-witcher-spyro-diciembre-2026.html'
+  },
+  {
+    id: "insilico-ism9528-analgesico-no-opioide-ia-primera-dosis-humana-diciembre-2026",
+    titulo: "Un analgésico no opioide diseñado con IA ya se probó en una persona: el CEO de Insilico",
+    extracto: "Insilico Medicine completó la primera dosis en humanos de ISM9528, un candidato oral contra el dolor creado con sus plataformas de IA. El voluntario fue su propio fundador.",
+    fecha: '2026-12-07',
+    fechaDisplay: '7 de diciembre de 2026',
+    categoria: 'biotecnologia',
+    tags: ["inteligencia-artificial", "biotecnologia", "insilico-medicine", "ism9528", "dolor", "farmacos"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://www.thenationalnews.com/resizer/v2/75GMI5PQA5HNPNEDAKMPFATPNM.jpeg?auth=773590ec526ca494f2b191e481ab6205f94704679aaa591de86cecc2c8ebd682&smart=true&width=1200&height=630",
+    archivo: 'posts/insilico-ism9528-analgesico-no-opioide-ia-primera-dosis-humana-diciembre-2026.html'
+  },
+  {
+    id: "samsung-odyssey-g6-g60h-1100hz-precio-usd-900-diciembre-2026",
+    titulo: "Samsung Odyssey G6 de 1.100 Hz: sale en diciembre en EE.UU. a USD 899,99",
+    extracto: "El primer monitor de 1.100 Hz llega a las tiendas de Estados Unidos este mes. Es un IPS de 27 pulgadas con modo dual: 1440p a 600 Hz o 720p a 1.100 Hz.",
+    fecha: '2026-12-07',
+    fechaDisplay: '7 de diciembre de 2026',
+    categoria: 'tecnologia',
+    tags: ["monitores", "samsung", "odyssey-g6", "perifericos", "esports", "1100hz"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://img.global.news.samsung.com/global/wp-content/uploads/2026/11/23163704/Samsung-TVs-and-Displays-Odyssey-G6-Launch_main1.jpg",
+    archivo: 'posts/samsung-odyssey-g6-g60h-1100hz-precio-usd-900-diciembre-2026.html'
+  },
+  {
     id: "nsa-ia-cifrado-poscuantico-bitcoin-alerta-diciembre-2026",
     titulo: "La NSA pide apurar el cambio de cifrado por avances de la IA: qué significa para vos",
     extracto: "La agencia de EE.UU. habla de una amenaza significativa para parte de la criptografía actual, aunque aclara que no es inmediata ni generalizada. Bitcoin lo sintió fuerte.",

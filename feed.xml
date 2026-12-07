@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>The Game Awards 2026: horario en Argentina, dónde verlo y qué está confirmado</title>
+      <link>https://puntodespawn.com/posts/game-awards-2026-horario-argentina-donde-ver-gta-6-witcher-spyro-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/game-awards-2026-horario-argentina-donde-ver-gta-6-witcher-spyro-diciembre-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>La gala es el jueves 10 de diciembre a las 21:30 de Argentina. GTA VI tendrá una presentación musical especial, Spyro vuelve a aparecer y CD Projekt RED tiró una pista de The Witcher.</description>
+      <media:content url="https://assets.thegameawards.com/2026/08/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp" medium="image"/>
+    </item>
+    <item>
+      <title>Un analgésico no opioide diseñado con IA ya se probó en una persona: el CEO de Insilico</title>
+      <link>https://puntodespawn.com/posts/insilico-ism9528-analgesico-no-opioide-ia-primera-dosis-humana-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/insilico-ism9528-analgesico-no-opioide-ia-primera-dosis-humana-diciembre-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Insilico Medicine completó la primera dosis en humanos de ISM9528, un candidato oral contra el dolor creado con sus plataformas de IA. El voluntario fue su propio fundador.</description>
+      <media:content url="https://www.thenationalnews.com/resizer/v2/75GMI5PQA5HNPNEDAKMPFATPNM.jpeg?auth=773590ec526ca494f2b191e481ab6205f94704679aaa591de86cecc2c8ebd682&amp;smart=true&amp;width=1200&amp;height=630" medium="image"/>
+    </item>
+    <item>
+      <title>Samsung Odyssey G6 de 1.100 Hz: sale en diciembre en EE.UU. a USD 899,99</title>
+      <link>https://puntodespawn.com/posts/samsung-odyssey-g6-g60h-1100hz-precio-usd-900-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/samsung-odyssey-g6-g60h-1100hz-precio-usd-900-diciembre-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>El primer monitor de 1.100 Hz llega a las tiendas de Estados Unidos este mes. Es un IPS de 27 pulgadas con modo dual: 1440p a 600 Hz o 720p a 1.100 Hz.</description>
+      <media:content url="https://img.global.news.samsung.com/global/wp-content/uploads/2026/11/23163704/Samsung-TVs-and-Displays-Odyssey-G6-Launch_main1.jpg" medium="image"/>
+    </item>
     <item>
       <title>La NSA pide apurar el cambio de cifrado por avances de la IA: qué significa para vos</title>
       <link>https://puntodespawn.com/posts/nsa-ia-cifrado-poscuantico-bitcoin-alerta-diciembre-2026.html</link>
@@ -226,30 +250,6 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>Un análisis de Oliver Wyman dice que el 45% de los fármacos de empresas &quot;AI-native&quot; pasaron la fase 2, contra 29% del promedio. Pero casi la mitad de los programas sigue en curso y la IA aún es solo 1% a 2% del pipeline clínico.</description>
       <media:content url="https://images.highwise.com/stories/414674-1795428324811.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Gemini ahora hace tareas por vos: llama a negocios, paga cuentas y compra, gratis (pero todavía no en Argentina)</title>
-      <link>https://puntodespawn.com/posts/gemini-modo-tarea-gratis-llamadas-pagos-60-apps-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/gemini-modo-tarea-gratis-llamadas-pagos-60-apps-noviembre-2026.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Google lanzó el modo Tarea en Gemini con el modelo 4 Hydrogen: agenda turnos, analiza facturas y arma compras conectado a más de 60 apps. Es gratis en seis países, entre los que no está Argentina.</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566_1.width-1300.png" medium="image"/>
-    </item>
-    <item>
-      <title>Oregon demanda a OpenAI por USD 2.035 millones: dice que ChatGPT pone en riesgo a los chicos y que la empresa mintió sobre su seguridad</title>
-      <link>https://puntodespawn.com/posts/oregon-demanda-openai-chatgpt-ninos-2035-millones-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/oregon-demanda-openai-chatgpt-ninos-2035-millones-noviembre-2026.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>El fiscal general de Oregon presentó una demanda contra OpenAI por la seguridad de ChatGPT para menores. Son acusaciones del Estado, todavía no probadas en la Justicia, y OpenAI no respondió oficialmente.</description>
-      <media:content url="https://tsnmedia.org/wp-content/uploads/2026/11/oregon-ag-openai-chatgpt-child-safety.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>PS Plus diciembre 2026: llegan Dynasty Warriors: Origins y el primer Ratchet &amp; Clank, y se van tres juegos</title>
-      <link>https://puntodespawn.com/posts/ps-plus-diciembre-2026-dynasty-warriors-origins-ratchet-clank-15-diciembre.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/ps-plus-diciembre-2026-dynasty-warriors-origins-ratchet-clank-15-diciembre.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>El 15 de diciembre se suman Dynasty Warriors: Origins (Extra) y Ratchet &amp; Clank de PS2 (Premium). Salen Granblue Fantasy: Relink, Somerville y Fade to Silence. Sony aún no mostró la lista completa.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2384580/header.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
