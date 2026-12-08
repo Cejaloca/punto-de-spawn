@@ -1,5 +1,31 @@
 const POSTS = [
   {
+    id: "lol-parche-2624-akshan-kennen-nocturne-buffs-shaco-briar-kaisa-nerfs-diciembre-2026",
+    titulo: "LoL parche 26.24, el último del año: buffs a Akshan, Kennen y Nocturne, y nerfs a Shaco, Briar y Kai'Sa",
+    extracto: "Sale el 9 de diciembre y queda activo hasta la temporada 2027. Suben ocho campeones, bajan otros ocho y el Iceborn Gauntlet gana Ability Haste.",
+    fecha: "2026-12-08",
+    fechaDisplay: "8 de diciembre de 2026",
+    categoria: "patch-notes",
+    tags: ["league-of-legends", "patch-notes", "riot-games", "akshan", "shaco", "kaisa"],
+    juego: "league-of-legends",
+    juegoDisplay: "League of Legends",
+    imagen: "https://www.hotspawn.com/wp-content/uploads/2026/12/League-of-Legends-Patch-26.24.webp",
+    archivo: "posts/lol-parche-2624-akshan-kennen-nocturne-buffs-shaco-briar-kaisa-nerfs-diciembre-2026.html"
+  },
+  {
+    id: "google-lentes-gemini-intelligent-eyewear-venta-10-diciembre-precio-2026",
+    titulo: "Los lentes con Gemini de Google salen a la venta el 10 de diciembre: qué hacen y cuánto cuestan",
+    extracto: "Los Intelligent Eyewear con Android XR arrancan en USD 395, no tienen pantalla y funcionan por voz. Por ahora solo se venden en Estados Unidos y Corea del Sur.",
+    fecha: "2026-12-08",
+    fechaDisplay: "8 de diciembre de 2026",
+    categoria: "tecnologia",
+    tags: ["inteligencia-artificial", "google", "gemini", "android-xr", "lentes-inteligentes", "samsung"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog1_Banner.width-1300.png",
+    archivo: "posts/google-lentes-gemini-intelligent-eyewear-venta-10-diciembre-precio-2026.html"
+  },
+  {
     id: "game-awards-2026-horario-argentina-donde-ver-gta-6-witcher-spyro-diciembre-2026",
     titulo: "The Game Awards 2026: horario en Argentina, dónde verlo y qué está confirmado",
     extracto: "La gala es el jueves 10 de diciembre a las 21:30 de Argentina. GTA VI tendrá una presentación musical especial, Spyro vuelve a aparecer y CD Projekt RED tiró una pista de The Witcher.",

@@ -5,13 +5,29 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>LoL parche 26.24, el último del año: buffs a Akshan, Kennen y Nocturne, y nerfs a Shaco, Briar y Kai'Sa</title>
+      <link>https://puntodespawn.com/posts/lol-parche-2624-akshan-kennen-nocturne-buffs-shaco-briar-kaisa-nerfs-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/lol-parche-2624-akshan-kennen-nocturne-buffs-shaco-briar-kaisa-nerfs-diciembre-2026.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Sale el 9 de diciembre y queda activo hasta la temporada 2027. Suben ocho campeones, bajan otros ocho y el Iceborn Gauntlet gana Ability Haste.</description>
+      <media:content url="https://www.hotspawn.com/wp-content/uploads/2026/12/League-of-Legends-Patch-26.24.webp" medium="image"/>
+    </item>
+    <item>
+      <title>Los lentes con Gemini de Google salen a la venta el 10 de diciembre: qué hacen y cuánto cuestan</title>
+      <link>https://puntodespawn.com/posts/google-lentes-gemini-intelligent-eyewear-venta-10-diciembre-precio-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/google-lentes-gemini-intelligent-eyewear-venta-10-diciembre-precio-2026.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Los Intelligent Eyewear con Android XR arrancan en USD 395, no tienen pantalla y funcionan por voz. Por ahora solo se venden en Estados Unidos y Corea del Sur.</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog1_Banner.width-1300.png" medium="image"/>
+    </item>
     <item>
       <title>The Game Awards 2026: horario en Argentina, dónde verlo y qué está confirmado</title>
       <link>https://puntodespawn.com/posts/game-awards-2026-horario-argentina-donde-ver-gta-6-witcher-spyro-diciembre-2026.html</link>
@@ -234,22 +250,6 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>World of Warcraft: Forever salió el 4 de noviembre con 4 zonas nuevas, 9 mazmorras y la raza Skyborne. El 9 de diciembre llegan tres raids, el modo hardcore sale este invierno y hay contenido planeado hasta el verano de 2027.</description>
       <media:content url="https://wow.zamimg.com/uploads/guide/seo/34785.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Edición genética: Beam logra resultados positivos en anemia falciforme y el Reino Unido aprueba Casgevy desde los 5 años</title>
-      <link>https://puntodespawn.com/posts/beam-risto-cel-anemia-falciforme-resultados-pivotales-casgevy-ninos-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/beam-risto-cel-anemia-falciforme-resultados-pivotales-casgevy-ninos-noviembre-2026.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Beam Therapeutics dice que risto-cel cumplió el objetivo principal de su estudio clave en anemia falciforme y prepara pedir aprobación a la FDA. En paralelo, el MHRA británico extendió Casgevy a chicos de 5 años o más.</description>
-      <media:content url="https://upload.wikimedia.org/wikipedia/commons/a/ac/Sickle_cell_01.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Los remedios de biotecnológicas con IA avanzan más en fase 2: 45% frente a 29% en toda la industria</title>
-      <link>https://puntodespawn.com/posts/oliver-wyman-biotecnologicas-ia-fase-2-45-por-ciento-rentosertib-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/oliver-wyman-biotecnologicas-ia-fase-2-45-por-ciento-rentosertib-noviembre-2026.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Un análisis de Oliver Wyman dice que el 45% de los fármacos de empresas &quot;AI-native&quot; pasaron la fase 2, contra 29% del promedio. Pero casi la mitad de los programas sigue en curso y la IA aún es solo 1% a 2% del pipeline clínico.</description>
-      <media:content url="https://images.highwise.com/stories/414674-1795428324811.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
