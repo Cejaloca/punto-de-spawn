@@ -1,5 +1,44 @@
 const POSTS = [
   {
+    id: "epic-holiday-sale-mystery-game-steam-winter-sale-diciembre-2026",
+    titulo: "Epic Holiday Sale: arranca el 10 de diciembre con juego misterioso gratis, y Steam le sigue el 17",
+    extracto: "La Holiday Sale de Epic va del 10 de diciembre al 7 de enero y abre con el primer Mystery Game gratis. La Winter Sale de Steam arranca el 17.",
+    fecha: "2026-12-09",
+    fechaDisplay: "9 de diciembre de 2026",
+    categoria: "ofertas",
+    tags: ["epic-games", "steam", "gratis", "descuentos", "ofertas", "mystery-game", "winter-sale"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://cdn.akamai.steamstatic.com/steam/apps/2144740/header.jpg",
+    archivo: "posts/epic-holiday-sale-mystery-game-steam-winter-sale-diciembre-2026.html"
+  },
+  {
+    id: "precios-gpu-ram-2027-memoria-hardware-unboxed-trendforce-diciembre-2026",
+    titulo: "Placas de video más caras en 2027: el análisis que proyecta una RTX 5060 Ti cerca de USD 1.000",
+    extracto: "Hardware Unboxed y TrendForce advierten que la memoria cuesta hasta seis veces más que a mediados de 2025 y que las GPU podrían seguir subiendo en 2027.",
+    fecha: "2026-12-09",
+    fechaDisplay: "9 de diciembre de 2026",
+    categoria: "tecnologia",
+    tags: ["gpu", "nvidia", "amd", "memoria-ram", "precios", "hardware", "trendforce"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TUF_5060_Ti_01.jpg",
+    archivo: "posts/precios-gpu-ram-2027-memoria-hardware-unboxed-trendforce-diciembre-2026.html"
+  },
+  {
+    id: "gemini-4-live-translate-google-voz-latencia-70-idiomas-diciembre-2026",
+    titulo: "Gemini 4 Live y Live Translate: voz más rápida y traducción en más de 70 idiomas",
+    extracto: "Google bajó a 0,39 segundos el tiempo hasta el primer audio de Gemini Live. La traducción en tiempo real llega a Google Translate en Android y iOS.",
+    fecha: "2026-12-09",
+    fechaDisplay: "9 de diciembre de 2026",
+    categoria: "tecnologia",
+    tags: ["inteligencia-artificial", "google", "gemini", "gemini-live", "traduccion", "voz"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+    archivo: "posts/gemini-4-live-translate-google-voz-latencia-70-idiomas-diciembre-2026.html"
+  },
+  {
     id: "lol-parche-2624-akshan-kennen-nocturne-buffs-shaco-briar-kaisa-nerfs-diciembre-2026",
     titulo: "LoL parche 26.24, el último del año: buffs a Akshan, Kennen y Nocturne, y nerfs a Shaco, Briar y Kai'Sa",
     extracto: "Sale el 9 de diciembre y queda activo hasta la temporada 2027. Suben ocho campeones, bajan otros ocho y el Iceborn Gauntlet gana Ability Haste.",

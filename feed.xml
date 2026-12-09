@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Epic Holiday Sale: arranca el 10 de diciembre con juego misterioso gratis, y Steam le sigue el 17</title>
+      <link>https://puntodespawn.com/posts/epic-holiday-sale-mystery-game-steam-winter-sale-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/epic-holiday-sale-mystery-game-steam-winter-sale-diciembre-2026.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>La Holiday Sale de Epic va del 10 de diciembre al 7 de enero y abre con el primer Mystery Game gratis. La Winter Sale de Steam arranca el 17.</description>
+      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2144740/header.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Placas de video más caras en 2027: el análisis que proyecta una RTX 5060 Ti cerca de USD 1.000</title>
+      <link>https://puntodespawn.com/posts/precios-gpu-ram-2027-memoria-hardware-unboxed-trendforce-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/precios-gpu-ram-2027-memoria-hardware-unboxed-trendforce-diciembre-2026.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Hardware Unboxed y TrendForce advierten que la memoria cuesta hasta seis veces más que a mediados de 2025 y que las GPU podrían seguir subiendo en 2027.</description>
+      <media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TUF_5060_Ti_01.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Gemini 4 Live y Live Translate: voz más rápida y traducción en más de 70 idiomas</title>
+      <link>https://puntodespawn.com/posts/gemini-4-live-translate-google-voz-latencia-70-idiomas-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/gemini-4-live-translate-google-voz-latencia-70-idiomas-diciembre-2026.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Google bajó a 0,39 segundos el tiempo hasta el primer audio de Gemini Live. La traducción en tiempo real llega a Google Translate en Android y iOS.</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png" medium="image"/>
+    </item>
     <item>
       <title>LoL parche 26.24, el último del año: buffs a Akshan, Kennen y Nocturne, y nerfs a Shaco, Briar y Kai'Sa</title>
       <link>https://puntodespawn.com/posts/lol-parche-2624-akshan-kennen-nocturne-buffs-shaco-briar-kaisa-nerfs-diciembre-2026.html</link>
@@ -226,30 +250,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <description>El parche del 19 de noviembre arranca el Rivals' Day 2026 con un check-in de hasta 1.900 Units, tres chromas nuevos, Pop &amp; Win con opción de Emoji y fixes para Nightcrawler, Black Cat y Mantis.</description>
       <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2767030/header.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Steam antes del Black Friday: Red Dead 2 al 75%, FF7 Rebirth al 85% y Detroit a USD 3,19</title>
-      <link>https://puntodespawn.com/posts/steam-ofertas-rdr2-75-ff7-rebirth-85-it-takes-two-detroit-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/steam-ofertas-rdr2-75-ff7-rebirth-85-it-takes-two-detroit-noviembre-2026.html</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Descuentos fuertes en Steam con precios en dólares: Red Dead Redemption 2, It Takes Two, Final Fantasy VII Rebirth y Detroit: Become Human, con fechas de fin.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>GTA VI en PC: sigue sin fecha oficial, pero el rumor apunta al primer trimestre de 2027</title>
-      <link>https://puntodespawn.com/posts/gta-6-port-pc-sin-fecha-oficial-rumor-primer-trimestre-2027-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/gta-6-port-pc-sin-fecha-oficial-rumor-primer-trimestre-2027-noviembre-2026.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Rockstar lanzó GTA VI solo en PS5 y Xbox Series. No hay fecha para PC, pero un reporte habla de principios de 2027 y un ex director técnico de la compañía cree que la IA los empuja a acortar la espera.</description>
-      <media:content url="https://cdn.mos.cms.futurecdn.net/gMvYBKzqNGgwzXhZgvjq88-1920-80.png" medium="image"/>
-    </item>
-    <item>
-      <title>WoW Forever ya está en juego: qué trajo el lanzamiento y qué viene (raids el 9 de diciembre, hardcore en invierno)</title>
-      <link>https://puntodespawn.com/posts/wow-forever-lanzamiento-4-noviembre-hoja-de-ruta-raids-hardcore-2027.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/wow-forever-lanzamiento-4-noviembre-hoja-de-ruta-raids-hardcore-2027.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>World of Warcraft: Forever salió el 4 de noviembre con 4 zonas nuevas, 9 mazmorras y la raza Skyborne. El 9 de diciembre llegan tres raids, el modo hardcore sale este invierno y hay contenido planeado hasta el verano de 2027.</description>
-      <media:content url="https://wow.zamimg.com/uploads/guide/seo/34785.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
