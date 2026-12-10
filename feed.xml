@@ -5,13 +5,29 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Marvel Rivals 11.5: mañana llega Dracula, con nerfs a Hela y Psylocke</title>
+      <link>https://puntodespawn.com/posts/marvel-rivals-temporada-11-5-dracula-balance-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/marvel-rivals-temporada-11-5-dracula-balance-diciembre-2026.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>La Temporada 11.5 arranca el 11 de diciembre con Dracula como Vanguard, una tanda grande de balance, un traje gratis de Gorr y mejoras de rendimiento en PC.</description>
+      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2767030/header.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Game Pass: hoy entra Schedule I y el 15 se van seis juegos</title>
+      <link>https://puntodespawn.com/posts/game-pass-diciembre-2026-schedule-i-bioshock-bethesda-salidas.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/game-pass-diciembre-2026-schedule-i-bioshock-bethesda-salidas.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Schedule I debuta en Xbox y aparece la trilogía BioShock. El 17 llegan expansiones de Bethesda, y entre el 15 y el 31 se van 13 juegos.</description>
+      <media:content url="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1785744977" medium="image"/>
+    </item>
     <item>
       <title>Epic Holiday Sale: arranca el 10 de diciembre con juego misterioso gratis, y Steam le sigue el 17</title>
       <link>https://puntodespawn.com/posts/epic-holiday-sale-mystery-game-steam-winter-sale-diciembre-2026.html</link>
@@ -234,22 +250,6 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <description>La junta de Nvidia reincorporó a Huang por unanimidad diez días después de su renuncia. Qué cambia en la empresa, qué sigue investigándose y si afecta a las GeForce.</description>
       <media:content url="https://puntodespawn.com/images/posts/nvidia-driver-rollback-595-fans-2026-05.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>OpenAI dice que GPT-6 ya puede diseñar proteínas: qué funcionó en el laboratorio y qué falta</title>
-      <link>https://puntodespawn.com/posts/openai-gpt-6-diseno-proteinas-laboratorio-onava-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/openai-gpt-6-diseno-proteinas-laboratorio-onava-noviembre-2026.html</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Una versión previa de GPT-6.2 propuso proteínas que Onava fabricó y probó, con evidencia de unión en varios blancos. Todavía es investigación sin revisión de pares.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Marvel Rivals cumple dos años: hasta 1.900 Units gratis y Twitch Drops de las Grand Finals</title>
-      <link>https://puntodespawn.com/posts/marvel-rivals-aniversario-rivals-day-1900-units-twitch-drops-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/marvel-rivals-aniversario-rivals-day-1900-units-twitch-drops-noviembre-2026.html</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>El parche del 19 de noviembre arranca el Rivals' Day 2026 con un check-in de hasta 1.900 Units, tres chromas nuevos, Pop &amp; Win con opción de Emoji y fixes para Nightcrawler, Black Cat y Mantis.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2767030/header.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

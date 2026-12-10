@@ -1,5 +1,31 @@
 const POSTS = [
   {
+    id: "marvel-rivals-temporada-11-5-dracula-balance-diciembre-2026",
+    titulo: "Marvel Rivals 11.5: mañana llega Dracula, con nerfs a Hela y Psylocke",
+    extracto: "La Temporada 11.5 arranca el 11 de diciembre con Dracula como Vanguard, una tanda grande de balance, un traje gratis de Gorr y mejoras de rendimiento en PC.",
+    fecha: "2026-12-10",
+    fechaDisplay: "10 de diciembre de 2026",
+    categoria: "patch-notes",
+    tags: ["marvel-rivals", "patch-notes", "dracula", "netease", "temporada-11-5"],
+    juego: "marvel-rivals",
+    juegoDisplay: "Marvel Rivals",
+    imagen: "https://cdn.akamai.steamstatic.com/steam/apps/2767030/header.jpg",
+    archivo: "posts/marvel-rivals-temporada-11-5-dracula-balance-diciembre-2026.html"
+  },
+  {
+    id: "game-pass-diciembre-2026-schedule-i-bioshock-bethesda-salidas",
+    titulo: "Game Pass: hoy entra Schedule I y el 15 se van seis juegos",
+    extracto: "Schedule I debuta en Xbox y aparece la trilogía BioShock. El 17 llegan expansiones de Bethesda, y entre el 15 y el 31 se van 13 juegos.",
+    fecha: "2026-12-10",
+    fechaDisplay: "10 de diciembre de 2026",
+    categoria: "gaming",
+    tags: ["game-pass", "xbox", "schedule-i", "bioshock", "bethesda"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1785744977",
+    archivo: "posts/game-pass-diciembre-2026-schedule-i-bioshock-bethesda-salidas.html"
+  },
+  {
     id: "epic-holiday-sale-mystery-game-steam-winter-sale-diciembre-2026",
     titulo: "Epic Holiday Sale: arranca el 10 de diciembre con juego misterioso gratis, y Steam le sigue el 17",
     extracto: "La Holiday Sale de Epic va del 10 de diciembre al 7 de enero y abre con el primer Mystery Game gratis. La Winter Sale de Steam arranca el 17.",
