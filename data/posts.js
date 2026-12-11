@@ -1,5 +1,44 @@
 const POSTS = [
   {
+    id: "game-awards-2026-ganadores-gta-6-goty-anuncios-witcher-4-diciembre-2026",
+    titulo: "The Game Awards 2026: GTA VI se llevó el GOTY y estos son los anuncios que importan",
+    extracto: "GTA VI ganó ocho premios, League of Legends fue el mejor juego de esports y hay fechas para God of War Laufey, Metro 2039 y más. Además, beta abierta de Monster Hunter Wilds hasta el lunes 14.",
+    fecha: "2026-12-11",
+    fechaDisplay: "11 de diciembre de 2026",
+    categoria: "gaming",
+    tags: ["the-game-awards", "goty", "gta-6", "the-witcher-4", "monster-hunter-wilds", "anuncios"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://assets.thegameawards.com/2026/08/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp",
+    archivo: "posts/game-awards-2026-ganadores-gta-6-goty-anuncios-witcher-4-diciembre-2026.html"
+  },
+  {
+    id: "epic-gratis-skull-and-bones-deluxe-17-diciembre-2026",
+    titulo: "Epic regala Skull and Bones Deluxe: reclamalo antes del jueves 17",
+    extracto: "El primer juego misterioso de la Holiday Sale es el RPG de piratas de Ubisoft, en su edición Deluxe de USD 39,99. Tenés hasta el 17 de diciembre a las 13 de Argentina.",
+    fecha: "2026-12-11",
+    fechaDisplay: "11 de diciembre de 2026",
+    categoria: "ofertas",
+    tags: ["epic-games", "skull-and-bones", "ubisoft", "gratis", "ofertas", "mystery-game"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853730/9d4e3e06c30ccc2e2891dab843566b33be9b8874/header_alt_assets_4.jpg?t=1796724367",
+    archivo: "posts/epic-gratis-skull-and-bones-deluxe-17-diciembre-2026.html"
+  },
+  {
+    id: "radar-ia-enfermedades-raras-ensayo-medicos-nature-medicine-diciembre-2026",
+    titulo: "Una IA abierta ayudó a médicos a acertar más en enfermedades raras, pero también a equivocarse más seguros",
+    extracto: "En un ensayo publicado en Nature Medicine, los médicos que usaron el modelo RaDaR acertaron el 49,4% de los casos contra el 28% de quienes solo buscaron en internet.",
+    fecha: "2026-12-11",
+    fechaDisplay: "11 de diciembre de 2026",
+    categoria: "biotecnologia",
+    tags: ["inteligencia-artificial", "biotecnologia", "radar", "enfermedades-raras", "diagnostico", "nature-medicine"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/posts/ia.jpg",
+    archivo: "posts/radar-ia-enfermedades-raras-ensayo-medicos-nature-medicine-diciembre-2026.html"
+  },
+  {
     id: "marvel-rivals-temporada-11-5-dracula-balance-diciembre-2026",
     titulo: "Marvel Rivals 11.5: mañana llega Dracula, con nerfs a Hela y Psylocke",
     extracto: "La Temporada 11.5 arranca el 11 de diciembre con Dracula como Vanguard, una tanda grande de balance, un traje gratis de Gorr y mejoras de rendimiento en PC.",

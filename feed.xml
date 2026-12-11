@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>The Game Awards 2026: GTA VI se llevó el GOTY y estos son los anuncios que importan</title>
+      <link>https://puntodespawn.com/posts/game-awards-2026-ganadores-gta-6-goty-anuncios-witcher-4-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/game-awards-2026-ganadores-gta-6-goty-anuncios-witcher-4-diciembre-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>GTA VI ganó ocho premios, League of Legends fue el mejor juego de esports y hay fechas para God of War Laufey, Metro 2039 y más. Además, beta abierta de Monster Hunter Wilds hasta el lunes 14.</description>
+      <media:content url="https://assets.thegameawards.com/2026/08/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp" medium="image"/>
+    </item>
+    <item>
+      <title>Epic regala Skull and Bones Deluxe: reclamalo antes del jueves 17</title>
+      <link>https://puntodespawn.com/posts/epic-gratis-skull-and-bones-deluxe-17-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/epic-gratis-skull-and-bones-deluxe-17-diciembre-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>El primer juego misterioso de la Holiday Sale es el RPG de piratas de Ubisoft, en su edición Deluxe de USD 39,99. Tenés hasta el 17 de diciembre a las 13 de Argentina.</description>
+      <media:content url="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853730/9d4e3e06c30ccc2e2891dab843566b33be9b8874/header_alt_assets_4.jpg?t=1796724367" medium="image"/>
+    </item>
+    <item>
+      <title>Una IA abierta ayudó a médicos a acertar más en enfermedades raras, pero también a equivocarse más seguros</title>
+      <link>https://puntodespawn.com/posts/radar-ia-enfermedades-raras-ensayo-medicos-nature-medicine-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/radar-ia-enfermedades-raras-ensayo-medicos-nature-medicine-diciembre-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>En un ensayo publicado en Nature Medicine, los médicos que usaron el modelo RaDaR acertaron el 49,4% de los casos contra el 28% de quienes solo buscaron en internet.</description>
+      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
+    </item>
     <item>
       <title>Marvel Rivals 11.5: mañana llega Dracula, con nerfs a Hela y Psylocke</title>
       <link>https://puntodespawn.com/posts/marvel-rivals-temporada-11-5-dracula-balance-diciembre-2026.html</link>
@@ -226,30 +250,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>Plus, Pro y Business van a compartir el límite de uso entre ChatGPT y Codex. Instant queda afuera de la cuenta, pero quienes más lo usan pueden toparse antes con el tope.</description>
       <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Epic regala Bread &amp; Fred y un pack para Firestone, y hoy arranca el Black Friday en Steam</title>
-      <link>https://puntodespawn.com/posts/epic-gratis-bread-fred-firestone-black-friday-26-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/epic-gratis-bread-fred-firestone-black-friday-26-noviembre-2026.html</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Desde este jueves a las 13 h y hasta el 3 de diciembre podés reclamar un cooperativo de pingüinos y contenido para Firestone. Además, horarios del Black Friday y una corrección sobre Alien: Isolation.</description>
-      <media:content url="https://puntodespawn.com/images/posts/epic-games.webp" medium="image"/>
-    </item>
-    <item>
-      <title>GeForce: reportan que Nvidia recortará entre 20% y 30% los chips gaming para fabricantes</title>
-      <link>https://puntodespawn.com/posts/nvidia-recorte-20-30-gpu-geforce-reporte-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/nvidia-recorte-20-30-gpu-geforce-reporte-noviembre-2026.html</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Un foro chino de la industria asegura que habrá menos GPUs para las marcas entre noviembre y enero. Nvidia no lo confirmó: qué se sabe y qué conviene hacer si estás por comprar.</description>
-      <media:content url="https://puntodespawn.com/images/posts/rtx-5060-reviews-vram-problema-2026-05.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Jensen Huang volvió a Nvidia: el directorio lo repuso como CEO, con la investigación todavía abierta</title>
-      <link>https://puntodespawn.com/posts/jensen-huang-vuelve-nvidia-ceo-directorio-investigacion-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/jensen-huang-vuelve-nvidia-ceo-directorio-investigacion-noviembre-2026.html</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <description>La junta de Nvidia reincorporó a Huang por unanimidad diez días después de su renuncia. Qué cambia en la empresa, qué sigue investigándose y si afecta a las GeForce.</description>
-      <media:content url="https://puntodespawn.com/images/posts/nvidia-driver-rollback-595-fans-2026-05.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
