@@ -1,5 +1,44 @@
 const POSTS = [
   {
+    id: "nvidia-ssd-escrituras-driver-621-47-app-como-revisar-diciembre-2026",
+    titulo: "Nvidia arregló el driver que castigaba tu SSD, pero la NVIDIA App sigue escribiendo de más",
+    extracto: "El bug del driver se corrigió en la versión 621.40, pero hay reportes de que la NVIDIA App escribe registros sin parar con la PC quieta. Te mostramos cómo revisarlo en dos minutos.",
+    fecha: "2026-12-14",
+    fechaDisplay: "14 de diciembre de 2026",
+    categoria: "tecnologia",
+    tags: ["nvidia", "ssd", "drivers", "geforce", "hardware", "pc"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/posts/nvidia-driver-rollback-595-fans-2026-05.jpg",
+    archivo: "posts/nvidia-ssd-escrituras-driver-621-47-app-como-revisar-diciembre-2026.html"
+  },
+  {
+    id: "openai-gpt-6-3-astra-chatgpt-plus-work-codex-diciembre-2026",
+    titulo: "GPT-6.3 Astra: el nuevo modelo de OpenAI llegó, pero en Plus no aparece en el chat común",
+    extracto: "OpenAI lanzó GPT-6.3 Astra con tres veces más uso y capacidad de entender audio y video. Si pagás Plus lo tenés en Work y Codex; en la versión gratis no está.",
+    fecha: "2026-12-14",
+    fechaDisplay: "14 de diciembre de 2026",
+    categoria: "tecnologia",
+    tags: ["inteligencia-artificial", "openai", "chatgpt", "gpt-6", "codex"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/posts/ia.jpg",
+    archivo: "posts/openai-gpt-6-3-astra-chatgpt-plus-work-codex-diciembre-2026.html"
+  },
+  {
+    id: "hearthstone-parche-3722-yogg-hooktail-battlegrounds-diciembre-2026",
+    titulo: "Hearthstone 37.2.2: nerfs a Yogg y Hooktail, y sacudón en Battlegrounds",
+    extracto: "El último balance antes del receso de fin de año encarece dos legendarias en Standard, debilita a cinco tribus de Battlegrounds y sube a otras tres.",
+    fecha: "2026-12-14",
+    fechaDisplay: "14 de diciembre de 2026",
+    categoria: "patch-notes",
+    tags: ["hearthstone", "patch-notes", "blizzard", "battlegrounds", "arena"],
+    juego: "hearthstone",
+    juegoDisplay: "Hearthstone",
+    imagen: "https://media.esports.gg/uploads/2026/09/hearthstone-reign-of-the-black-empire-release-date-time-time-countdown-article-by-esportsgg-image-via-blizzard-entertainment-new-hearthstone-expansion-release-date.webp",
+    archivo: "posts/hearthstone-parche-3722-yogg-hooktail-battlegrounds-diciembre-2026.html"
+  },
+  {
     id: "game-awards-2026-ganadores-gta-6-goty-anuncios-witcher-4-diciembre-2026",
     titulo: "The Game Awards 2026: GTA VI se llevó el GOTY y estos son los anuncios que importan",
     extracto: "GTA VI ganó ocho premios, League of Legends fue el mejor juego de esports y hay fechas para God of War Laufey, Metro 2039 y más. Además, beta abierta de Monster Hunter Wilds hasta el lunes 14.",

@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Nvidia arregló el driver que castigaba tu SSD, pero la NVIDIA App sigue escribiendo de más</title>
+      <link>https://puntodespawn.com/posts/nvidia-ssd-escrituras-driver-621-47-app-como-revisar-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/nvidia-ssd-escrituras-driver-621-47-app-como-revisar-diciembre-2026.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>El bug del driver se corrigió en la versión 621.40, pero hay reportes de que la NVIDIA App escribe registros sin parar con la PC quieta. Te mostramos cómo revisarlo en dos minutos.</description>
+      <media:content url="https://puntodespawn.com/images/posts/nvidia-driver-rollback-595-fans-2026-05.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra: el nuevo modelo de OpenAI llegó, pero en Plus no aparece en el chat común</title>
+      <link>https://puntodespawn.com/posts/openai-gpt-6-3-astra-chatgpt-plus-work-codex-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/openai-gpt-6-3-astra-chatgpt-plus-work-codex-diciembre-2026.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>OpenAI lanzó GPT-6.3 Astra con tres veces más uso y capacidad de entender audio y video. Si pagás Plus lo tenés en Work y Codex; en la versión gratis no está.</description>
+      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Hearthstone 37.2.2: nerfs a Yogg y Hooktail, y sacudón en Battlegrounds</title>
+      <link>https://puntodespawn.com/posts/hearthstone-parche-3722-yogg-hooktail-battlegrounds-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/hearthstone-parche-3722-yogg-hooktail-battlegrounds-diciembre-2026.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>El último balance antes del receso de fin de año encarece dos legendarias en Standard, debilita a cinco tribus de Battlegrounds y sube a otras tres.</description>
+      <media:content url="https://media.esports.gg/uploads/2026/09/hearthstone-reign-of-the-black-empire-release-date-time-time-countdown-article-by-esportsgg-image-via-blizzard-entertainment-new-hearthstone-expansion-release-date.webp" medium="image"/>
+    </item>
     <item>
       <title>The Game Awards 2026: GTA VI se llevó el GOTY y estos son los anuncios que importan</title>
       <link>https://puntodespawn.com/posts/game-awards-2026-ganadores-gta-6-goty-anuncios-witcher-4-diciembre-2026.html</link>
@@ -227,29 +251,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>Blizzard va a probar el 2-2-2 en Competitivo durante cuatro semanas, con balance propio. Del nuevo héroe habrá novedades en las finales mundiales de la OWCS, que arrancan esta semana.</description>
       <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Black Friday en PlayStation y Xbox: Dead Space a USD 6,99 y FF7 Rebirth a USD 7,49</title>
-      <link>https://puntodespawn.com/posts/black-friday-playstation-xbox-ofertas-digitales-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/black-friday-playstation-xbox-ofertas-digitales-noviembre-2026.html</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>La PS Store tiene ofertas hasta el lunes 30 y Xbox estira las suyas, en principio, hasta el 2 de diciembre. Elegimos los precios que más rinden y te contamos la letra chica.</description>
-      <media:content url="https://puntodespawn.com/images/posts/forza-horizon-6-reviews-92-metacritic-2026.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Arkheron entra hoy en acceso anticipado y se juega gratis hasta el domingo 29</title>
-      <link>https://puntodespawn.com/posts/arkheron-acceso-anticipado-gratis-27-29-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/arkheron-acceso-anticipado-gratis-27-29-noviembre-2026.html</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>El debut del estudio de Rob Pardo, ex Blizzard, llega a Steam, PS5 y Xbox con equipos de tres y crossplay. Cómo probarlo sin pagar, cuánto sale y qué PC pide.</description>
-    </item>
-    <item>
-      <title>ChatGPT junta Chat y Work en un solo cupo: qué cambia desde diciembre si pagás</title>
-      <link>https://puntodespawn.com/posts/chatgpt-chat-work-cupo-compartido-plus-pro-business-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/chatgpt-chat-work-cupo-compartido-plus-pro-business-noviembre-2026.html</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Plus, Pro y Business van a compartir el límite de uso entre ChatGPT y Codex. Instant queda afuera de la cuenta, pero quienes más lo usan pueden toparse antes con el tope.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
