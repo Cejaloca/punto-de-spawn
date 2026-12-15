@@ -1,5 +1,31 @@
 const POSTS = [
   {
+    id: "gemini-live-agente-tareas-segundo-plano-diciembre-2026",
+    titulo: "Gemini Live ahora hace tareas por vos y te avisa cuando terminó, aunque cortes la llamada",
+    extracto: "Google convirtió el modo de voz de Gemini en un agente: le encargás varias tareas, cortás y te llega una notificación. Es gratis en la app, pero no está disponible en todos los países.",
+    fecha: "2026-12-15",
+    fechaDisplay: "15 de diciembre de 2026",
+    categoria: "tecnologia",
+    tags: ["inteligencia-artificial", "google", "gemini", "gemini-live", "agentes"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/posts/ia.jpg",
+    archivo: "posts/gemini-live-agente-tareas-segundo-plano-diciembre-2026.html"
+  },
+  {
+    id: "monster-hunter-wilds-switch-2-resenas-ascendance-2027-diciembre-2026",
+    titulo: "Monster Hunter Wilds ya está en Switch 2: cómo salió en las reseñas y qué pasa con Ascendance",
+    extracto: "La versión de Switch 2 salió el 4 de diciembre a USD 39,99 con crossplay y contenido completo. Las reseñas van de 7,5 a 9 sobre 10, con ojo en la resolución en portátil.",
+    fecha: "2026-12-15",
+    fechaDisplay: "15 de diciembre de 2026",
+    categoria: "gaming",
+    tags: ["monster-hunter-wilds", "capcom", "nintendo-switch-2", "ascendance", "resenas"],
+    juego: "monster-hunter-wilds",
+    juegoDisplay: "Monster Hunter Wilds",
+    imagen: "https://cdn.akamai.steamstatic.com/steam/apps/2246340/header.jpg",
+    archivo: "posts/monster-hunter-wilds-switch-2-resenas-ascendance-2027-diciembre-2026.html"
+  },
+  {
     id: "nvidia-ssd-escrituras-driver-621-47-app-como-revisar-diciembre-2026",
     titulo: "Nvidia arregló el driver que castigaba tu SSD, pero la NVIDIA App sigue escribiendo de más",
     extracto: "El bug del driver se corrigió en la versión 621.40, pero hay reportes de que la NVIDIA App escribe registros sin parar con la PC quieta. Te mostramos cómo revisarlo en dos minutos.",

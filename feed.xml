@@ -5,13 +5,29 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Gemini Live ahora hace tareas por vos y te avisa cuando terminó, aunque cortes la llamada</title>
+      <link>https://puntodespawn.com/posts/gemini-live-agente-tareas-segundo-plano-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/gemini-live-agente-tareas-segundo-plano-diciembre-2026.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Google convirtió el modo de voz de Gemini en un agente: le encargás varias tareas, cortás y te llega una notificación. Es gratis en la app, pero no está disponible en todos los países.</description>
+      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Monster Hunter Wilds ya está en Switch 2: cómo salió en las reseñas y qué pasa con Ascendance</title>
+      <link>https://puntodespawn.com/posts/monster-hunter-wilds-switch-2-resenas-ascendance-2027-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/monster-hunter-wilds-switch-2-resenas-ascendance-2027-diciembre-2026.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>La versión de Switch 2 salió el 4 de diciembre a USD 39,99 con crossplay y contenido completo. Las reseñas van de 7,5 a 9 sobre 10, con ojo en la resolución en portátil.</description>
+      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2246340/header.jpg" medium="image"/>
+    </item>
     <item>
       <title>Nvidia arregló el driver que castigaba tu SSD, pero la NVIDIA App sigue escribiendo de más</title>
       <link>https://puntodespawn.com/posts/nvidia-ssd-escrituras-driver-621-47-app-como-revisar-diciembre-2026.html</link>
@@ -234,22 +250,6 @@
       <guid isPermaLink="true">https://puntodespawn.com/posts/game-pass-se-van-8-juegos-outlast-trials-hela-diciembre-2026.html</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>Este lunes 30 dejan el servicio Aliens: Dark Descent, Banishers y otros seis. Desde el 1 de diciembre llegan las primeras incorporaciones: qué entra, cuándo y en qué plan.</description>
-      <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>IA contra el cáncer de mama: arrancó un ensayo con casi 700.000 mujeres en el Reino Unido</title>
-      <link>https://puntodespawn.com/posts/nhs-edith-ensayo-ia-mamografias-700000-mujeres-noviembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/nhs-edith-ensayo-ia-mamografias-700000-mujeres-noviembre-2026.html</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>El sistema de salud británico empezó a sumar participantes a EDITH, que prueba si un especialista asistido por IA puede leer la mayoría de las mamografías en lugar de dos.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Overwatch Temporada 6: vuelve el 6v6 con cola de roles y asoma Hudson, el nuevo DPS</title>
-      <link>https://puntodespawn.com/posts/overwatch-temporada-6-6v6-cola-de-roles-hudson-owcs-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/overwatch-temporada-6-6v6-cola-de-roles-hudson-owcs-diciembre-2026.html</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Blizzard va a probar el 2-2-2 en Competitivo durante cuatro semanas, con balance propio. Del nuevo héroe habrá novedades en las finales mundiales de la OWCS, que arrancan esta semana.</description>
       <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
     </item>
   </channel>
