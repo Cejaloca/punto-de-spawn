@@ -5,13 +5,29 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Calvicie: un anticuerpo diseñado con IA hizo crecer pelo, pero en muy pocos pacientes</title>
+      <link>https://puntodespawn.com/posts/absci-abs-201-calvicie-anticuerpo-ia-datos-parciales-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/absci-abs-201-calvicie-anticuerpo-ia-datos-parciales-diciembre-2026.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Absci publicó datos parciales de ABS-201: hasta 52 pelos más por cm² contra placebo, con apenas 7 personas tratadas en la medición clave. La acción cayó cerca de 30%.</description>
+      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>PS Plus Extra: ya entraron Astro Bot y Mass Effect, y hay lista de salidas para enero</title>
+      <link>https://puntodespawn.com/posts/ps-plus-extra-diciembre-2026-astro-bot-mass-effect-salidas-enero.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/ps-plus-extra-diciembre-2026-astro-bot-mass-effect-salidas-enero.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>El catálogo de diciembre está disponible desde el 15. Te dejamos los juegos, cuáles son solo Premium y los seis que se van el 19 de enero, con Resident Evil Village entre ellos.</description>
+      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2384580/header.jpg" medium="image"/>
+    </item>
     <item>
       <title>Gemini Live ahora hace tareas por vos y te avisa cuando terminó, aunque cortes la llamada</title>
       <link>https://puntodespawn.com/posts/gemini-live-agente-tareas-segundo-plano-diciembre-2026.html</link>
@@ -234,22 +250,6 @@
       <guid isPermaLink="true">https://puntodespawn.com/posts/ps-plus-essential-diciembre-2026-tony-hawk-xenoverse-2-amnesia-bunker.html</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description>Ya rigen los juegos mensuales de PlayStation Plus, con plazo hasta el 4 de enero. Qué trae cada uno, en qué consola y cómo sumarlos a tu biblioteca.</description>
-      <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Hearthstone 37.2: arranca la Temporada 15 de Battlegrounds y hay sobres gratis</title>
-      <link>https://puntodespawn.com/posts/hearthstone-parche-372-battlegrounds-temporada-15-warped-empire-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/hearthstone-parche-372-battlegrounds-temporada-15-warped-empire-diciembre-2026.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>El parche del 1 de diciembre trae Warped Empire, dos héroes, la vuelta de la Timewarped Tavern y un nerf a Goldrinn. Repasamos también el calendario de eventos y regalos.</description>
-      <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Game Pass: hoy se van 8 juegos y mañana entran The Outlast Trials y Hela</title>
-      <link>https://puntodespawn.com/posts/game-pass-se-van-8-juegos-outlast-trials-hela-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/game-pass-se-van-8-juegos-outlast-trials-hela-diciembre-2026.html</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Este lunes 30 dejan el servicio Aliens: Dark Descent, Banishers y otros seis. Desde el 1 de diciembre llegan las primeras incorporaciones: qué entra, cuándo y en qué plan.</description>
       <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
     </item>
   </channel>

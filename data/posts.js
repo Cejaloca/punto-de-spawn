@@ -1,5 +1,31 @@
 const POSTS = [
   {
+    id: "absci-abs-201-calvicie-anticuerpo-ia-datos-parciales-diciembre-2026",
+    titulo: "Calvicie: un anticuerpo diseñado con IA hizo crecer pelo, pero en muy pocos pacientes",
+    extracto: "Absci publicó datos parciales de ABS-201: hasta 52 pelos más por cm² contra placebo, con apenas 7 personas tratadas en la medición clave. La acción cayó cerca de 30%.",
+    fecha: "2026-12-16",
+    fechaDisplay: "16 de diciembre de 2026",
+    categoria: "biotecnologia",
+    tags: ["inteligencia-artificial", "biotecnologia", "absci", "abs-201", "calvicie", "ensayo-clinico"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://puntodespawn.com/images/posts/ia.jpg",
+    archivo: "posts/absci-abs-201-calvicie-anticuerpo-ia-datos-parciales-diciembre-2026.html"
+  },
+  {
+    id: "ps-plus-extra-diciembre-2026-astro-bot-mass-effect-salidas-enero",
+    titulo: "PS Plus Extra: ya entraron Astro Bot y Mass Effect, y hay lista de salidas para enero",
+    extracto: "El catálogo de diciembre está disponible desde el 15. Te dejamos los juegos, cuáles son solo Premium y los seis que se van el 19 de enero, con Resident Evil Village entre ellos.",
+    fecha: "2026-12-16",
+    fechaDisplay: "16 de diciembre de 2026",
+    categoria: "ofertas",
+    tags: ["ps-plus", "playstation", "astro-bot", "mass-effect", "ofertas"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: "https://cdn.akamai.steamstatic.com/steam/apps/2384580/header.jpg",
+    archivo: "posts/ps-plus-extra-diciembre-2026-astro-bot-mass-effect-salidas-enero.html"
+  },
+  {
     id: "gemini-live-agente-tareas-segundo-plano-diciembre-2026",
     titulo: "Gemini Live ahora hace tareas por vos y te avisa cuando terminó, aunque cortes la llamada",
     extracto: "Google convirtió el modo de voz de Gemini en un agente: le encargás varias tareas, cortás y te llega una notificación. Es gratis en la app, pero no está disponible en todos los países.",
