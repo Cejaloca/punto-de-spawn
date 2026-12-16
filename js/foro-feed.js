@@ -51,7 +51,7 @@ function forumLoadFeed() {
 
   query.then(function (res) {
     if (res.error) {
-      container.innerHTML = '<div class="loading">No se pudo cargar el foro. Probá de nuevo en un rato.</div>';
+      container.innerHTML = '<div class="loading">El foro está en pausa por mantenimiento. Mientras tanto, podés escribirnos desde <a href="contacto.html">Contacto</a> o por Instagram <a href="https://www.instagram.com/puntodespawn.ok" target="_blank" rel="noopener">@puntodespawn.ok</a>.</div>';
       console.error(res.error);
       return;
     }

@@ -65,6 +65,19 @@ const POSTS = [
     archivo: "posts/nvidia-ssd-escrituras-driver-621-47-app-como-revisar-diciembre-2026.html"
   },
   {
+    id: 'regalos-gamer-navidad-2026-ideas-por-presupuesto',
+    titulo: "Regalos gamer para Navidad 2026: 9 ideas que valen la pena, de $28.000 a $360.000",
+    extracto: "Elegimos periféricos, monitores y joysticks con buenas opiniones y buen precio en Mercado Libre, ordenados por presupuesto. Precios revisados el 16 de diciembre.",
+    fecha: '2026-12-16',
+    fechaDisplay: '16 de diciembre de 2026',
+    categoria: 'ofertas',
+    tags: ["regalos", "navidad", "perifericos", "guia-de-compra", "ofertas"],
+    juego: null,
+    juegoDisplay: null,
+    imagen: 'https://http2.mlstatic.com/D_NQ_NP_867974-MLA95394632236_102025-O.webp',
+    archivo: 'posts/regalos-gamer-navidad-2026-ideas-por-presupuesto.html'
+  },
+  {
     id: "openai-gpt-6-3-astra-chatgpt-plus-work-codex-diciembre-2026",
     titulo: "GPT-6.3 Astra: el nuevo modelo de OpenAI llegó, pero en Plus no aparece en el chat común",
     extracto: "OpenAI lanzó GPT-6.3 Astra con tres veces más uso y capacidad de entender audio y video. Si pagás Plus lo tenés en Work y Codex; en la versión gratis no está.",
@@ -5088,7 +5101,7 @@ const POSTS = [
     tags: ['marvel-rivals', 'patch-notes', 'gaming'],
     juego: 'marvel-rivals',
     juegoDisplay: 'Marvel Rivals',
-    imagen: 'images/posts/hogwarts-legacy-gratis-epic-mayo-2026.jpg',
+    imagen: 'images/posts/marvel-rivals-season-8-2026.jpg',
     archivo: 'posts/2026-04-16/marvel-rivals-season-7-5-black-cat-2026.html'
   },
   {

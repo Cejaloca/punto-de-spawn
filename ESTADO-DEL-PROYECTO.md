@@ -1,5 +1,5 @@
 # Estado del proyecto — PuntoDeSpawn
-*Actualizado: 11 de noviembre de 2026*
+*Actualizado: 16 de diciembre de 2026*
 
 ---
 
@@ -61,7 +61,7 @@ El deploy:
 - GitHub Pages publica en ~2 minutos
 
 ### Flujo automático (tarea programada)
-- Tarea `newsletter-gaming-tech` corre **lunes, miércoles y viernes a las 10 AM**
+- Tarea programada en la nube (newsletter) corre **lunes a viernes a las 9:47 (hora AR)** y trabaja directo sobre el repo
 - Busca novedades de gaming, IA y periféricos, crea 2-3 posts y hace deploy automático
 
 ---
@@ -257,7 +257,7 @@ with open('admin.html', 'w') as f: f.write(content)
 ## 11. Google AdSense
 
 - **Publisher ID:** `ca-pub-5515559999355995`
-- **Estado:** en revisión (solicitado el 6 de julio de 2026)
+- **Estado:** solicitud del 6/7/2026 rechazada el 14/7 ("el sitio no está listo"). El 11/12/2026 Google avisó que la cuenta se desactiva en 30 días si no se activa (≈ 10/01/2027). Se puede reactivar después.
 - **ads.txt:** `google.com, pub-5515559999355995, DIRECT, f08c47fec0942fa0`
 - **Cobro futuro:** ARQ (wire transfer USD) — configurar en Pagos cuando aprueben
 
@@ -274,17 +274,23 @@ with open('admin.html', 'w') as f: f.write(content)
 
 ---
 
-## 13. Monetización pendiente
+## 13. Monetización
 
-**Afiliados (no implementado aún):**
-- Mercado Libre Afiliados: 1-4% en ARS
-- Amazon Associates: 1-4% en USD (cobro por wire con ARQ)
-- Plan: sección "Dónde comprarlo" en posts de periféricos + posts tipo "los mejores X"
+**Afiliados Mercado Libre (activo):**
+- Cuenta de afiliados de Juli (tag `julird24`), links cortos `meli.la` generados desde el portal con la sesión abierta en Chrome.
+- `data/ofertas.js` alimenta la sección **Setup Spawn** de `ofertas.html` y los bloques de productos dentro de notas (`<div class="deals-inline shop-grid" data-ofertas="id1,id2"></div>`, requiere cargar `data/ofertas.js` y `js/ofertas.js` en el post).
+- Cada producto: precio con fecha (`PRECIOS_REVISADOS`), specs, perfil (Precio/calidad, Para arrancar, Oferta, Upgrade, Joya escondida), rating y opiniones de la ficha.
+- Revisar precios y disponibilidad una vez por mes. Linkear siempre a la ficha de catálogo `/p/MLA...`.
+- Comisiones AR (fuente secundaria, nov 2026): 8% general / 4% electrónica y computación en venta directa; la mitad en venta indirecta. Ventana de 24 h desde el click. Cobro en Mercado Pago desde $30.000, requiere monotributo.
+
+**Amazon Associates (descartado por ahora, dic 2026):** 1–3% en gaming/PC, exige 3 ventas en 180 días, el lector argentino paga IVA 21% + dólar tarjeta, y no hay pago por transferencia local en Argentina.
 
 **Push notifications (OneSignal):** evaluado, pospuesto
-**Newsletter:** evaluado, pospuesto
+**Newsletter por mail:** evaluado, pospuesto
 
----
+**Plan (13/07/2026):** 1) ofertas con afiliados ML ✅ — 2) una guía de compra evergreen por semana (primera: regalos gamer Navidad 2026) — 3) newsletter con captura de mail — 4) AdSense en segundo plano.
+
+**Foro (comunidad.html):** el proyecto Supabase está pausado desde el 7/9/2026; la página muestra un aviso de mantenimiento.
 
 ## 14. Cuentas vinculadas
 
@@ -307,4 +313,4 @@ with open('admin.html', 'w') as f: f.write(content)
 - **Home:** 12 notas iniciales, `<h1>` oculto para SEO, degradado del destacado más oscuro.
 - **Imágenes rotas:** `js/posts.js` reemplaza la portada de una card por el gradiente si la imagen externa no carga.
 - **Sitemap:** `generate-sitemap.py` incluye patch-notes, biotecnología, esports y privacidad, sin duplicar la home.
-- **Pendiente:** 13 posts de abril/mayo siguen sin imagen; hay 3 HTML huérfanos en `posts/2026-03-31`, `2026-04-02` y `2026-04-04` que no figuran en `posts.js`; la mayoría de las imágenes siguen enlazadas desde sitios externos.
+- **Pendiente:** 13 posts de abril/mayo y uno del 27/11 siguen sin imagen (muestran el gradiente de la categoría); hay 3 HTML huérfanos en `posts/2026-03-31`, `2026-04-02` y `2026-04-04` que no figuran en `posts.js`; la mayoría de las imágenes siguen enlazadas desde sitios externos.
