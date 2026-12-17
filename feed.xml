@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Hoy arranca la Winter Sale de Steam y Epic empieza los regalos diarios: horarios para Argentina</title>
+      <link>https://puntodespawn.com/posts/steam-winter-sale-epic-regalo-diario-horarios-17-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/steam-winter-sale-epic-regalo-diario-horarios-17-diciembre-2026.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tenés hasta las 13 para reclamar Skull and Bones; a esa hora aparece otro juego gratis por 24 horas, y a las 15 abre la Winter Sale de Steam.</description>
+      <media:content url="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853730/9d4e3e06c30ccc2e2891dab843566b33be9b8874/header_alt_assets_4.jpg?t=1796724367" medium="image"/>
+    </item>
+    <item>
+      <title>Marvel Rivals: llegó Path to Doomsday, con un traje gratis de Nightcrawler</title>
+      <link>https://puntodespawn.com/posts/marvel-rivals-path-to-doomsday-traje-gratis-nightcrawler-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/marvel-rivals-path-to-doomsday-traje-gratis-nightcrawler-diciembre-2026.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>El parche del 17 de diciembre suma un modo cooperativo de 15 jugadores, vuelve la fiesta de Jeff y trae Twitch Drops de Thor desde mañana.</description>
+      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2767030/header.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Lyria 4: la IA musical de Google ahora te deja cambiar una parte sin rehacer todo el tema</title>
+      <link>https://puntodespawn.com/posts/google-lyria-4-musica-con-ia-flow-music-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/google-lyria-4-musica-con-ia-flow-music-diciembre-2026.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>El nuevo modelo crea temas de hasta 5 minutos, parte de un tarareo y edita por secciones. Se puede probar gratis en Flow Music, con letra chica.</description>
+      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
+    </item>
     <item>
       <title>Calvicie: un anticuerpo diseñado con IA hizo crecer pelo, pero en muy pocos pacientes</title>
       <link>https://puntodespawn.com/posts/absci-abs-201-calvicie-anticuerpo-ia-datos-parciales-diciembre-2026.html</link>
@@ -227,30 +251,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>Qué podés reclamar gratis este mes con Prime Gaming y cuándo vence cada uno, cuándo cambia el juego de Epic y desde cuándo arranca la Winter Sale de Steam.</description>
       <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/1244460/header.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>CellGemma: el modelo abierto de DeepMind que predice cómo responden las células a un tratamiento</title>
-      <link>https://puntodespawn.com/posts/deepmind-cellgemma-modelo-abierto-celulas-cancer-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/deepmind-cellgemma-modelo-abierto-celulas-cancer-diciembre-2026.html</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Google DeepMind lanzó CellGemma, una IA con licencia Apache 2.0 que corre en una GPU de estación de trabajo y simula respuestas celulares a fármacos y edición genética para acelerar la investigación del cáncer.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Anthropic atrasa el entrenamiento de su próximo modelo y OpenAI propone límites a la superinteligencia</title>
-      <link>https://puntodespawn.com/posts/anthropic-atrasa-entrenamiento-modelo-openai-limites-superinteligencia-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/anthropic-atrasa-entrenamiento-modelo-openai-limites-superinteligencia-diciembre-2026.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Anthropic corrió de noviembre a enero el preentrenamiento de su próxima IA para reforzar la seguridad. Qué prometió, qué dijo OpenAI y por qué hay quienes desconfían.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>PS Plus diciembre: desde hoy reclamás Tony Hawk's 3+4, Xenoverse 2 y Amnesia: The Bunker</title>
-      <link>https://puntodespawn.com/posts/ps-plus-essential-diciembre-2026-tony-hawk-xenoverse-2-amnesia-bunker.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/ps-plus-essential-diciembre-2026-tony-hawk-xenoverse-2-amnesia-bunker.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Ya rigen los juegos mensuales de PlayStation Plus, con plazo hasta el 4 de enero. Qué trae cada uno, en qué consola y cómo sumarlos a tu biblioteca.</description>
-      <media:content url="https://puntodespawn.com/images/og-default.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
