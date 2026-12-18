@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>LoL 26.24: el último parche de 2026 sube a Vayne y Akshan y baja a Leona y Darius; la ranked cierra el 6 de enero</title>
+      <link>https://puntodespawn.com/posts/lol-parche-2624-ultimo-2026-vayne-akshan-ranked-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/lol-parche-2624-ultimo-2026-vayne-akshan-ranked-diciembre-2026.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cambios a 17 campeones, cuatro skins nuevas y fechas clave: la temporada ranked termina el 6 de enero y los Classic se van con el 27.1.</description>
+      <media:content url="https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/751f022d38016d2b0775e1114e775e86f66ad998-1920x1080.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Nano Banana 3 y Midjourney V9: las dos IA de imágenes que cambiaron en diciembre</title>
+      <link>https://puntodespawn.com/posts/nano-banana-3-midjourney-v9-imagenes-ia-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/nano-banana-3-midjourney-v9-imagenes-ia-diciembre-2026.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Google ahora separa una imagen en capas y deja fondos transparentes; Midjourney pasó a V9 con vista previa en vivo y upscaler a 4K. Qué hace cada una.</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png" medium="image"/>
+    </item>
+    <item>
+      <title>Epic regala My Time at Sandrock hasta las 13 de hoy: reclamalo antes de que cambie el juego misterioso</title>
+      <link>https://puntodespawn.com/posts/epic-gratis-my-time-at-sandrock-18-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/epic-gratis-my-time-at-sandrock-18-diciembre-2026.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>El RPG de vida y construcción en un mundo postapocalíptico es gratis hasta las 13 (hora argentina) de este viernes. A esa hora entra otro juego misterioso.</description>
+      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/1084600/header.jpg" medium="image"/>
+    </item>
     <item>
       <title>Hoy arranca la Winter Sale de Steam y Epic empieza los regalos diarios: horarios para Argentina</title>
       <link>https://puntodespawn.com/posts/steam-winter-sale-epic-regalo-diario-horarios-17-diciembre-2026.html</link>
@@ -227,30 +251,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <description>A las 13:00 de Argentina cambia el juego gratis de Epic: llega un puzzle de misterio en una tienda de ocultismo. Además, último día de ARC Raiders al 50% en Steam.</description>
       <media:content url="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/7ae4a67e90472e7324a7c32ad2ac1dad14bea103/header.jpg?t=1794848784" medium="image"/>
-    </item>
-    <item>
-      <title>Character.AI ya tiene comprador: qué pasa con tus chats</title>
-      <link>https://puntodespawn.com/posts/character-ai-subasta-smirks-and-pangs-chats-usuarios-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/character-ai-subasta-smirks-and-pangs-chats-usuarios-diciembre-2026.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Una empresa casi desconocida ganó la subasta de la plataforma con una oferta de más de USD 32 millones. Los menores quedan afuera del traspaso y la justicia decide la semana que viene.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Valorant 13.11: desde el 11 de diciembre, Ascendant+ en Windows 10 necesita TPM y Secure Boot</title>
-      <link>https://puntodespawn.com/posts/valorant-parche-1311-tpm-secure-boot-windows-10-warden-buff-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/valorant-parche-1311-tpm-secure-boot-windows-10-warden-buff-diciembre-2026.html</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>El parche 13.11 sube la cadencia y la penetración de la Warden y avisa un cambio de requisitos en PC: si jugás Ascendant o más en Windows 10, tenés que activar TPM y Secure Boot.</description>
-      <media:content url="https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/251811e3a630dfc25ed619104f37d072fd18910f-1920x1080.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Juegos gratis de diciembre: Prime Gaming, el último día de Bread &amp; Fred y la fecha de la Winter Sale de Steam</title>
-      <link>https://puntodespawn.com/posts/prime-gaming-diciembre-2026-jurassic-world-evolution-2-epic-bread-fred-steam-winter-sale.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/prime-gaming-diciembre-2026-jurassic-world-evolution-2-epic-bread-fred-steam-winter-sale.html</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Qué podés reclamar gratis este mes con Prime Gaming y cuándo vence cada uno, cuándo cambia el juego de Epic y desde cuándo arranca la Winter Sale de Steam.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/1244460/header.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
