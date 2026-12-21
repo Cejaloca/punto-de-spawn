@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Winter Sale de Steam: 8 ofertas que valen la pena, y Graveyard Keeper gratis en Epic hasta las 13</title>
+      <link>https://puntodespawn.com/posts/steam-winter-sale-ofertas-graveyard-keeper-gratis-epic-21-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/steam-winter-sale-ofertas-graveyard-keeper-gratis-epic-21-diciembre-2026.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Red Dead 2 a USD 14,99, Hogwarts Legacy a USD 5,99 y más. Además, Epic regala Graveyard Keeper solo hasta hoy al mediodía.</description>
+      <media:content url="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961" medium="image"/>
+    </item>
+    <item>
+      <title>Anthropic dice que su IA encontró cientos de pistas en biología y ofrece USD 100 millones para comprobarlas</title>
+      <link>https://puntodespawn.com/posts/claude-conjectures-anthropic-biologia-becas-100-millones-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/claude-conjectures-anthropic-biologia-becas-100-millones-diciembre-2026.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Claude Conjectures es un catálogo de hipótesis sin confirmar generadas por agentes de IA. Un investigador de Harvard ya cuestionó parte del material.</description>
+      <media:content url="https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>ChatGPT ahora puede ver tu pantalla mientras le hablás, pero el video es solo para planes pagos</title>
+      <link>https://puntodespawn.com/posts/chatgpt-voz-video-pantalla-compartida-gpt-live-12-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/chatgpt-voz-video-pantalla-compartida-gpt-live-12-diciembre-2026.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>GPT-Live-1.2 suma cámara en vivo y pantalla compartida al modo Voz en iOS y Android. En el plan gratis queda solo el audio.</description>
+      <media:content url="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill" medium="image"/>
+    </item>
     <item>
       <title>LoL 26.24: el último parche de 2026 sube a Vayne y Akshan y baja a Leona y Darius; la ranked cierra el 6 de enero</title>
       <link>https://puntodespawn.com/posts/lol-parche-2624-ultimo-2026-vayne-akshan-ranked-diciembre-2026.html</link>
@@ -227,30 +251,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <description>La agencia de EE.UU. habla de una amenaza significativa para parte de la criptografía actual, aunque aclara que no es inmediata ni generalizada. Bitcoin lo sintió fuerte.</description>
       <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Path of Exile 2 pasa a ser gratis el 11 de diciembre con la versión 1.0</title>
-      <link>https://puntodespawn.com/posts/path-of-exile-2-version-1-0-gratis-11-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/path-of-exile-2-version-1-0-gratis-11-diciembre-2026.html</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>El ARPG de Grinding Gear Games sale del acceso anticipado, suma las clases Duelist y Shadow y completa la campaña. Si te registrás antes, hay cosméticos de regalo.</description>
-      <media:content url="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1795039854" medium="image"/>
-    </item>
-    <item>
-      <title>ARC Raiders cayó de sorpresa en Game Pass, y el 8 de diciembre suma PvE permanente</title>
-      <link>https://puntodespawn.com/posts/arc-raiders-game-pass-sorpresa-ceasefire-pve-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/arc-raiders-game-pass-sorpresa-ceasefire-pve-diciembre-2026.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Desde hoy se juega con Game Pass Ultimate, Premium y PC. En cinco días llega Ceasefire, una condición de mapa sin peleas contra otros jugadores como foco.</description>
-      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323" medium="image"/>
-    </item>
-    <item>
-      <title>Epic regala Strange Antiquities desde hoy: tenés hasta el 10 de diciembre</title>
-      <link>https://puntodespawn.com/posts/epic-gratis-strange-antiquities-3-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/epic-gratis-strange-antiquities-3-diciembre-2026.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>A las 13:00 de Argentina cambia el juego gratis de Epic: llega un puzzle de misterio en una tienda de ocultismo. Además, último día de ARC Raiders al 50% en Steam.</description>
-      <media:content url="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/7ae4a67e90472e7324a7c32ad2ac1dad14bea103/header.jpg?t=1794848784" medium="image"/>
     </item>
   </channel>
 </rss>
