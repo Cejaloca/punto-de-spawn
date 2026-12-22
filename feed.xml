@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Keychron avisa que descargas de Assist y QMK Toolbox del 5 al 9 de diciembre pudieron ser falsas: qué hacer</title>
+      <link>https://puntodespawn.com/posts/keychron-descargas-falsas-assist-qmk-toolbox-aviso-malware-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/keychron-descargas-falsas-assist-qmk-toolbox-aviso-malware-diciembre-2026.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Los links oficiales del Launcher habrían servido instaladores no genuinos durante cuatro días. Si configuraste tu teclado en esa ventana, revisalo.</description>
+      <media:content url="https://cdn.mos.cms.futurecdn.net/y5ad3Ft7Zi6Z9SdDH6d4Z-1920-80.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Vuelve la RTX 3070 Ti: Gainward la vende en China a unos USD 544 con un chip reciclado de la 3080 Ti</title>
+      <link>https://puntodespawn.com/posts/rtx-3070-ti-vuelve-gainward-china-chip-3080-ti-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/rtx-3070-ti-vuelve-gainward-china-chip-3080-ti-diciembre-2026.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Es la misma placa de 8 GB, pero con el die GA102 sobrante de la 3080 Ti y 320 W. Por ahora solo se ve en tiendas chinas; en Europa hay un listado sin stock.</description>
+      <media:content url="https://hwbusters.com/wp-content/uploads/2026/12/rtx-3070-ti-returns-hero.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Meta lanzó Muse Glimmer 1.5: una IA de 30.000 millones de parámetros que corre en tu PC, gratis y con licencia abierta</title>
+      <link>https://puntodespawn.com/posts/meta-muse-glimmer-1-5-ia-local-30b-gpu-24gb-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/meta-muse-glimmer-1-5-ia-local-30b-gpu-24gb-diciembre-2026.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Apache 2.0, pensada para programar y usar agentes sin internet. Entra en una placa de 24 GB, aunque los resultados que muestra Meta son propios.</description>
+      <media:content url="https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp" medium="image"/>
+    </item>
     <item>
       <title>Winter Sale de Steam: 8 ofertas que valen la pena, y Graveyard Keeper gratis en Epic hasta las 13</title>
       <link>https://puntodespawn.com/posts/steam-winter-sale-ofertas-graveyard-keeper-gratis-epic-21-diciembre-2026.html</link>
@@ -227,30 +251,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>La gala es el jueves 10 de diciembre a las 21:30 de Argentina. GTA VI tendrá una presentación musical especial, Spyro vuelve a aparecer y CD Projekt RED tiró una pista de The Witcher.</description>
       <media:content url="https://assets.thegameawards.com/2026/08/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp" medium="image"/>
-    </item>
-    <item>
-      <title>Un analgésico no opioide diseñado con IA ya se probó en una persona: el CEO de Insilico</title>
-      <link>https://puntodespawn.com/posts/insilico-ism9528-analgesico-no-opioide-ia-primera-dosis-humana-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/insilico-ism9528-analgesico-no-opioide-ia-primera-dosis-humana-diciembre-2026.html</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Insilico Medicine completó la primera dosis en humanos de ISM9528, un candidato oral contra el dolor creado con sus plataformas de IA. El voluntario fue su propio fundador.</description>
-      <media:content url="https://www.thenationalnews.com/resizer/v2/75GMI5PQA5HNPNEDAKMPFATPNM.jpeg?auth=773590ec526ca494f2b191e481ab6205f94704679aaa591de86cecc2c8ebd682&amp;smart=true&amp;width=1200&amp;height=630" medium="image"/>
-    </item>
-    <item>
-      <title>Samsung Odyssey G6 de 1.100 Hz: sale en diciembre en EE.UU. a USD 899,99</title>
-      <link>https://puntodespawn.com/posts/samsung-odyssey-g6-g60h-1100hz-precio-usd-900-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/samsung-odyssey-g6-g60h-1100hz-precio-usd-900-diciembre-2026.html</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>El primer monitor de 1.100 Hz llega a las tiendas de Estados Unidos este mes. Es un IPS de 27 pulgadas con modo dual: 1440p a 600 Hz o 720p a 1.100 Hz.</description>
-      <media:content url="https://img.global.news.samsung.com/global/wp-content/uploads/2026/11/23163704/Samsung-TVs-and-Displays-Odyssey-G6-Launch_main1.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>La NSA pide apurar el cambio de cifrado por avances de la IA: qué significa para vos</title>
-      <link>https://puntodespawn.com/posts/nsa-ia-cifrado-poscuantico-bitcoin-alerta-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/nsa-ia-cifrado-poscuantico-bitcoin-alerta-diciembre-2026.html</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>La agencia de EE.UU. habla de una amenaza significativa para parte de la criptografía actual, aunque aclara que no es inmediata ni generalizada. Bitcoin lo sintió fuerte.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
