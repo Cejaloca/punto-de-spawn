@@ -5,13 +5,37 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Meta lanzó Muse Video 2 y Muse Image 2: videos de hasta 30 segundos con audio sincronizado</title>
+      <link>https://puntodespawn.com/posts/meta-muse-video-2-image-2-videos-30-segundos-audio-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/meta-muse-video-2-image-2-videos-30-segundos-audio-diciembre-2026.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Los nuevos modelos de Meta ya se despliegan en Muse y en la API. Meta no aclaró precio, resolución ni cuándo llegan a Instagram o WhatsApp.</description>
+      <media:content url="https://petapixel.com/assets/uploads/2026/12/Meta-Muse.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Overwatch: el parche del 18/12 baja a Widowmaker y D.Va en 6v6, y el evento navideño regala 12 cajas</title>
+      <link>https://puntodespawn.com/posts/overwatch-parche-balance-18-diciembre-widowmaker-dva-happy-holidays-cajas-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/overwatch-parche-balance-18-diciembre-widowmaker-dva-happy-holidays-cajas-2026.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ajustes a 6v6 para D.Va, Widowmaker, Pharah y más, y Happy Holidays con una caja legendaria gratis hasta el 4 de enero.</description>
+      <media:content url="https://bnetcmsus-a.akamaihd.net/cms/blog_header/6i/6I7PFFK9E8LF1796067772989.png" medium="image"/>
+    </item>
+    <item>
+      <title>Mistral 5 Flash y Nano: pesos abiertos con letra chica para empresas que facturan más de USD 1.000 millones</title>
+      <link>https://puntodespawn.com/posts/mistral-5-flash-nano-pesos-abiertos-licencia-mil-millones-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/mistral-5-flash-nano-pesos-abiertos-licencia-mil-millones-diciembre-2026.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Mistral abrió dos modelos en preview, uno de 422B y otro de 95B parámetros. Son baratos por API, pero para correrlos en casa hace falta hardware de datacenter.</description>
+      <media:content url="https://d.techtimes.com/en/full/480109/mistral-5-flash.png" medium="image"/>
+    </item>
     <item>
       <title>Keychron avisa que descargas de Assist y QMK Toolbox del 5 al 9 de diciembre pudieron ser falsas: qué hacer</title>
       <link>https://puntodespawn.com/posts/keychron-descargas-falsas-assist-qmk-toolbox-aviso-malware-diciembre-2026.html</link>
@@ -227,30 +251,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>Google bajó a 0,39 segundos el tiempo hasta el primer audio de Gemini Live. La traducción en tiempo real llega a Google Translate en Android y iOS.</description>
       <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png" medium="image"/>
-    </item>
-    <item>
-      <title>LoL parche 26.24, el último del año: buffs a Akshan, Kennen y Nocturne, y nerfs a Shaco, Briar y Kai'Sa</title>
-      <link>https://puntodespawn.com/posts/lol-parche-2624-akshan-kennen-nocturne-buffs-shaco-briar-kaisa-nerfs-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/lol-parche-2624-akshan-kennen-nocturne-buffs-shaco-briar-kaisa-nerfs-diciembre-2026.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Sale el 9 de diciembre y queda activo hasta la temporada 2027. Suben ocho campeones, bajan otros ocho y el Iceborn Gauntlet gana Ability Haste.</description>
-      <media:content url="https://www.hotspawn.com/wp-content/uploads/2026/12/League-of-Legends-Patch-26.24.webp" medium="image"/>
-    </item>
-    <item>
-      <title>Los lentes con Gemini de Google salen a la venta el 10 de diciembre: qué hacen y cuánto cuestan</title>
-      <link>https://puntodespawn.com/posts/google-lentes-gemini-intelligent-eyewear-venta-10-diciembre-precio-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/google-lentes-gemini-intelligent-eyewear-venta-10-diciembre-precio-2026.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Los Intelligent Eyewear con Android XR arrancan en USD 395, no tienen pantalla y funcionan por voz. Por ahora solo se venden en Estados Unidos y Corea del Sur.</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog1_Banner.width-1300.png" medium="image"/>
-    </item>
-    <item>
-      <title>The Game Awards 2026: horario en Argentina, dónde verlo y qué está confirmado</title>
-      <link>https://puntodespawn.com/posts/game-awards-2026-horario-argentina-donde-ver-gta-6-witcher-spyro-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/game-awards-2026-horario-argentina-donde-ver-gta-6-witcher-spyro-diciembre-2026.html</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>La gala es el jueves 10 de diciembre a las 21:30 de Argentina. GTA VI tendrá una presentación musical especial, Spyro vuelve a aparecer y CD Projekt RED tiró una pista de The Witcher.</description>
-      <media:content url="https://assets.thegameawards.com/2026/08/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp" medium="image"/>
     </item>
   </channel>
 </rss>
