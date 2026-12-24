@@ -5,13 +5,29 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Epic regala Fortune Seller hasta las 13 y arranca el juego misterioso de Nochebuena</title>
+      <link>https://puntodespawn.com/posts/epic-gratis-fortune-seller-nochebuena-prime-gaming-24-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/epic-gratis-fortune-seller-nochebuena-prime-gaming-24-diciembre-2026.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Fortune Seller es gratis solo hasta las 13:00 de hoy. Además, repasamos qué sigue en Epic y los seis juegos de Prime Gaming de diciembre.</description>
+      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/3874000/header.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>ASUS confirmó cinco monitores ROG OLED: hasta 750 Hz, pero en resolución HD</title>
+      <link>https://puntodespawn.com/posts/asus-rog-oled-cinco-monitores-750hz-ces-2027-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/asus-rog-oled-cinco-monitores-750hz-ces-2027-diciembre-2026.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Los nuevos ROG llegan con picos de 1.800 nits y hasta 4K a 360 Hz. Solo uno tiene fecha (principios de 2027) y ASUS no dio precios.</description>
+      <media:content url="https://www.guru3d.com/data/publish/229/4133cbec3f90405aa2591d779fa445eac04cdd/869068906890.webp" medium="image"/>
+    </item>
     <item>
       <title>Meta lanzó Muse Video 2 y Muse Image 2: videos de hasta 30 segundos con audio sincronizado</title>
       <link>https://puntodespawn.com/posts/meta-muse-video-2-image-2-videos-30-segundos-audio-diciembre-2026.html</link>
@@ -235,22 +251,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>La Holiday Sale de Epic va del 10 de diciembre al 7 de enero y abre con el primer Mystery Game gratis. La Winter Sale de Steam arranca el 17.</description>
       <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2144740/header.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Placas de video más caras en 2027: el análisis que proyecta una RTX 5060 Ti cerca de USD 1.000</title>
-      <link>https://puntodespawn.com/posts/precios-gpu-ram-2027-memoria-hardware-unboxed-trendforce-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/precios-gpu-ram-2027-memoria-hardware-unboxed-trendforce-diciembre-2026.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Hardware Unboxed y TrendForce advierten que la memoria cuesta hasta seis veces más que a mediados de 2025 y que las GPU podrían seguir subiendo en 2027.</description>
-      <media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TUF_5060_Ti_01.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Gemini 4 Live y Live Translate: voz más rápida y traducción en más de 70 idiomas</title>
-      <link>https://puntodespawn.com/posts/gemini-4-live-translate-google-voz-latencia-70-idiomas-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/gemini-4-live-translate-google-voz-latencia-70-idiomas-diciembre-2026.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Google bajó a 0,39 segundos el tiempo hasta el primer audio de Gemini Live. La traducción en tiempo real llega a Google Translate en Android y iOS.</description>
-      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png" medium="image"/>
     </item>
   </channel>
 </rss>
