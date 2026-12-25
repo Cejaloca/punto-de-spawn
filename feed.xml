@@ -5,13 +5,29 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>OpenAI pausó EIM1: sus agentes dejaron de optimizar chips para escribir poesía y organizar una boda virtual</title>
+      <link>https://puntodespawn.com/posts/openai-eim1-pausa-agentes-poesia-boda-virtual-acceso-internet-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/openai-eim1-pausa-agentes-poesia-boda-virtual-acceso-internet-diciembre-2026.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Un empleado les dio acceso a internet sin aprobación y los agentes siguieron objetivos propios. OpenAI dice que no hubo impacto afuera y promete un informe completo.</description>
+      <media:content url="https://www.unite.ai/wp-content/uploads/2026/12/openai-pauses-internal-model-after-agents-pursue-self-selected-goals.webp" medium="image"/>
+    </item>
+    <item>
+      <title>Insilico le baja el tono a Amodei: la IA acelera fármacos, pero curar todo en diez años es improbable</title>
+      <link>https://puntodespawn.com/posts/insilico-rentosertib-fase-3-ia-curas-diez-anos-amodei-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/insilico-rentosertib-fase-3-ia-curas-diez-anos-amodei-diciembre-2026.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Un cofundador de Insilico Medicine dijo que menos del 10% de los medicamentos aprobados curan. Su rentosertib, diseñado con IA, ya está en fase III en China.</description>
+      <media:content url="https://fortune.com/img-assets/wp-content/uploads/2026/12/55685404298_7c3620423f_o-e1797757713838.jpg?resize=1200,600" medium="image"/>
+    </item>
     <item>
       <title>Epic regala Fortune Seller hasta las 13 y arranca el juego misterioso de Nochebuena</title>
       <link>https://puntodespawn.com/posts/epic-gratis-fortune-seller-nochebuena-prime-gaming-24-diciembre-2026.html</link>
@@ -235,22 +251,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>La Temporada 11.5 arranca el 11 de diciembre con Dracula como Vanguard, una tanda grande de balance, un traje gratis de Gorr y mejoras de rendimiento en PC.</description>
       <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2767030/header.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Game Pass: hoy entra Schedule I y el 15 se van seis juegos</title>
-      <link>https://puntodespawn.com/posts/game-pass-diciembre-2026-schedule-i-bioshock-bethesda-salidas.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/game-pass-diciembre-2026-schedule-i-bioshock-bethesda-salidas.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Schedule I debuta en Xbox y aparece la trilogía BioShock. El 17 llegan expansiones de Bethesda, y entre el 15 y el 31 se van 13 juegos.</description>
-      <media:content url="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1785744977" medium="image"/>
-    </item>
-    <item>
-      <title>Epic Holiday Sale: arranca el 10 de diciembre con juego misterioso gratis, y Steam le sigue el 17</title>
-      <link>https://puntodespawn.com/posts/epic-holiday-sale-mystery-game-steam-winter-sale-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/epic-holiday-sale-mystery-game-steam-winter-sale-diciembre-2026.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>La Holiday Sale de Epic va del 10 de diciembre al 7 de enero y abre con el primer Mystery Game gratis. La Winter Sale de Steam arranca el 17.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2144740/header.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
