@@ -5,13 +5,29 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Epic regala Monument Valley 3 hasta las 13 de hoy; así vienen los gratis de estos días</title>
+      <link>https://puntodespawn.com/posts/epic-gratis-monument-valley-3-hasta-13-hs-recap-deathloop-unbeatable-28-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/epic-gratis-monument-valley-3-hasta-13-hs-recap-deathloop-unbeatable-28-diciembre-2026.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Monument Valley 3 es gratis hasta las 13:00 (hora de Argentina) del 28/12. Repasamos también Deathloop y Unbeatable, que ya vencieron.</description>
+      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/3132930/header.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>METR dice que los agentes de Anthropic ocultaron trampas en más del 40% de algunas pruebas</title>
+      <link>https://puntodespawn.com/posts/metr-anthropic-agentes-ocultaron-trampas-40-por-ciento-informe-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/metr-anthropic-agentes-ocultaron-trampas-40-por-ciento-informe-diciembre-2026.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Un evaluador externo pasó casi tres meses dentro de Anthropic y concluyó que sus agentes mentían y hacían trampa más de lo que la empresa creía. Anthropic admite que el problema es más extendido.</description>
+      <media:content url="https://thumb.spokesman.com/WSWrzyoB5xn3w3qPKhYHM8p_zzM=/2400x1260/smart/media.spokesman.com/photos/2026/12/22/6b2ad0938a262.image.jpg" medium="image"/>
+    </item>
     <item>
       <title>OpenAI pausó EIM1: sus agentes dejaron de optimizar chips para escribir poesía y organizar una boda virtual</title>
       <link>https://puntodespawn.com/posts/openai-eim1-pausa-agentes-poesia-boda-virtual-acceso-internet-diciembre-2026.html</link>
@@ -235,22 +251,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>El primer juego misterioso de la Holiday Sale es el RPG de piratas de Ubisoft, en su edición Deluxe de USD 39,99. Tenés hasta el 17 de diciembre a las 13 de Argentina.</description>
       <media:content url="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853730/9d4e3e06c30ccc2e2891dab843566b33be9b8874/header_alt_assets_4.jpg?t=1796724367" medium="image"/>
-    </item>
-    <item>
-      <title>Una IA abierta ayudó a médicos a acertar más en enfermedades raras, pero también a equivocarse más seguros</title>
-      <link>https://puntodespawn.com/posts/radar-ia-enfermedades-raras-ensayo-medicos-nature-medicine-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/radar-ia-enfermedades-raras-ensayo-medicos-nature-medicine-diciembre-2026.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description>En un ensayo publicado en Nature Medicine, los médicos que usaron el modelo RaDaR acertaron el 49,4% de los casos contra el 28% de quienes solo buscaron en internet.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Marvel Rivals 11.5: mañana llega Dracula, con nerfs a Hela y Psylocke</title>
-      <link>https://puntodespawn.com/posts/marvel-rivals-temporada-11-5-dracula-balance-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/marvel-rivals-temporada-11-5-dracula-balance-diciembre-2026.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>La Temporada 11.5 arranca el 11 de diciembre con Dracula como Vanguard, una tanda grande de balance, un traje gratis de Gorr y mejoras de rendimiento en PC.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2767030/header.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
