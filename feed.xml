@@ -5,13 +5,29 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Google le pone freno a Gemini: Carbon y Neon rechazarán pedidos para romper cifrados</title>
+      <link>https://puntodespawn.com/posts/gemini-carbon-neon-bloquea-criptoanalisis-salvaguardas-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/gemini-carbon-neon-bloquea-criptoanalisis-salvaguardas-diciembre-2026.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Desde el 27 de diciembre, Gemini Carbon y Neon bloquean usos para debilitar la criptografía masiva. Qué sigue permitido y por qué Google lo hizo ahora.</description>
+      <media:content url="https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823" medium="image"/>
+    </item>
+    <item>
+      <title>CellGemma: DeepMind libera un modelo abierto que predice cómo responden las células a un fármaco</title>
+      <link>https://puntodespawn.com/posts/cellgemma-deepmind-modelo-abierto-celulas-cancer-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/cellgemma-deepmind-modelo-abierto-celulas-cancer-diciembre-2026.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Corre en una sola GPU, tiene licencia Apache 2.0 y ayudó a encontrar candidatos para que las CAR-T ataquen células de cáncer de tiroides en el laboratorio.</description>
+      <media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png" medium="image"/>
+    </item>
     <item>
       <title>Claude Opus 5.6 y Sonnet 5.6, y Gemini Helium: más rendimiento al mismo precio</title>
       <link>https://puntodespawn.com/posts/claude-5-6-gemini-helium-sonnet-gratis-precios-diciembre-2026.html</link>
@@ -235,22 +251,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <description>La versión de Switch 2 salió el 4 de diciembre a USD 39,99 con crossplay y contenido completo. Las reseñas van de 7,5 a 9 sobre 10, con ojo en la resolución en portátil.</description>
       <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2246340/header.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Nvidia arregló el driver que castigaba tu SSD, pero la NVIDIA App sigue escribiendo de más</title>
-      <link>https://puntodespawn.com/posts/nvidia-ssd-escrituras-driver-621-47-app-como-revisar-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/nvidia-ssd-escrituras-driver-621-47-app-como-revisar-diciembre-2026.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>El bug del driver se corrigió en la versión 621.40, pero hay reportes de que la NVIDIA App escribe registros sin parar con la PC quieta. Te mostramos cómo revisarlo en dos minutos.</description>
-      <media:content url="https://puntodespawn.com/images/posts/nvidia-driver-rollback-595-fans-2026-05.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra: el nuevo modelo de OpenAI llegó, pero en Plus no aparece en el chat común</title>
-      <link>https://puntodespawn.com/posts/openai-gpt-6-3-astra-chatgpt-plus-work-codex-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/openai-gpt-6-3-astra-chatgpt-plus-work-codex-diciembre-2026.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI lanzó GPT-6.3 Astra con tres veces más uso y capacidad de entender audio y video. Si pagás Plus lo tenés en Work y Codex; en la versión gratis no está.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
