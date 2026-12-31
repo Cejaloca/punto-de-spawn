@@ -5,13 +5,29 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>Winter Sale de Steam: quedan 4 días, y Epic regala Another Crab's Treasure hasta las 13</title>
+      <link>https://puntodespawn.com/posts/steam-winter-sale-ultimos-dias-another-crabs-treasure-gratis-epic-31-diciembre-2026.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/steam-winter-sale-ultimos-dias-another-crabs-treasure-gratis-epic-31-diciembre-2026.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>It Takes Two a USD 7,99, Red Dead 2 a USD 14,99 y más ofertas que cierran el 4 de enero. Además, el juego gratis de Epic de hoy.</description>
+      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>League of Legends 2027: vuelve Kleptomancy, llega Titanborn y el rango se reinicia con Ranked Rush</title>
+      <link>https://puntodespawn.com/posts/lol-temporada-2027-kleptomancy-titanborn-ranked-rush-enero-2027.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/lol-temporada-2027-kleptomancy-titanborn-ranked-rush-enero-2027.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Riot adelantó la Season 1 de 2027: nuevas runas e ítems, Faelights fuera, ARAM Mayhem con augments y un reinicio visible a Iron IV. Qué está confirmado y qué no.</description>
+      <media:content url="https://insider-gaming.com/wp-content/uploads/2026/11/LOL27-S1_Season_1_2027_Dev_Update_Thumbnail_16x9_textless.jpg" medium="image"/>
+    </item>
     <item>
       <title>Google le pone freno a Gemini: Carbon y Neon rechazarán pedidos para romper cifrados</title>
       <link>https://puntodespawn.com/posts/gemini-carbon-neon-bloquea-criptoanalisis-salvaguardas-diciembre-2026.html</link>
@@ -235,22 +251,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>El catálogo de diciembre está disponible desde el 15. Te dejamos los juegos, cuáles son solo Premium y los seis que se van el 19 de enero, con Resident Evil Village entre ellos.</description>
       <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2384580/header.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Gemini Live ahora hace tareas por vos y te avisa cuando terminó, aunque cortes la llamada</title>
-      <link>https://puntodespawn.com/posts/gemini-live-agente-tareas-segundo-plano-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/gemini-live-agente-tareas-segundo-plano-diciembre-2026.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Google convirtió el modo de voz de Gemini en un agente: le encargás varias tareas, cortás y te llega una notificación. Es gratis en la app, pero no está disponible en todos los países.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Monster Hunter Wilds ya está en Switch 2: cómo salió en las reseñas y qué pasa con Ascendance</title>
-      <link>https://puntodespawn.com/posts/monster-hunter-wilds-switch-2-resenas-ascendance-2027-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/monster-hunter-wilds-switch-2-resenas-ascendance-2027-diciembre-2026.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>La versión de Switch 2 salió el 4 de diciembre a USD 39,99 con crossplay y contenido completo. Las reseñas van de 7,5 a 9 sobre 10, con ojo en la resolución en portátil.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2246340/header.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
