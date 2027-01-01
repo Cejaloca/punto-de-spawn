@@ -5,13 +5,29 @@
     <link>https://puntodespawn.com</link>
     <description>Revista digital de tecnología y gaming hecha en Argentina.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://puntodespawn.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://puntodespawn.com/favicon.svg</url>
       <title>PuntoDeSpawn</title>
       <link>https://puntodespawn.com</link>
     </image>
+    <item>
+      <title>PAYDAY 3 es gratis en Epic y esta vez dura hasta el 7 de enero</title>
+      <link>https://puntodespawn.com/posts/payday-3-gratis-epic-hasta-7-enero-2027.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/payday-3-gratis-epic-hasta-7-enero-2027.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>El último juego misterioso de las fiestas no dura 24 horas: se puede reclamar una semana entera. Además, qué queda de la Winter Sale de Steam.</description>
+      <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/084d685595c32bd752e0a49d217d47a1c788ef7d/header_alt_assets_9.jpg?t=1797524403" medium="image"/>
+    </item>
+    <item>
+      <title>ASUS ROG presentará placas de video de nueva generación en el CES el 5 de enero</title>
+      <link>https://puntodespawn.com/posts/asus-rog-ces-2027-placas-de-video-5-enero.html</link>
+      <guid isPermaLink="true">https://puntodespawn.com/posts/asus-rog-ces-2027-placas-de-video-5-enero.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Confirmó el evento 'Explore the ROG Lab' con GPUs, notebooks Zephyrus y monitores OLED. No dijo de qué chip son, así que separamos lo confirmado de la especulación.</description>
+      <media:content url="https://hwbusters.com/wp-content/uploads/2026/12/asus-1.jpg" medium="image"/>
+    </item>
     <item>
       <title>Winter Sale de Steam: quedan 4 días, y Epic regala Another Crab's Treasure hasta las 13</title>
       <link>https://puntodespawn.com/posts/steam-winter-sale-ultimos-dias-another-crabs-treasure-gratis-epic-31-diciembre-2026.html</link>
@@ -235,22 +251,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description>El nuevo modelo crea temas de hasta 5 minutos, parte de un tarareo y edita por secciones. Se puede probar gratis en Flow Music, con letra chica.</description>
       <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Calvicie: un anticuerpo diseñado con IA hizo crecer pelo, pero en muy pocos pacientes</title>
-      <link>https://puntodespawn.com/posts/absci-abs-201-calvicie-anticuerpo-ia-datos-parciales-diciembre-2026.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/absci-abs-201-calvicie-anticuerpo-ia-datos-parciales-diciembre-2026.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Absci publicó datos parciales de ABS-201: hasta 52 pelos más por cm² contra placebo, con apenas 7 personas tratadas en la medición clave. La acción cayó cerca de 30%.</description>
-      <media:content url="https://puntodespawn.com/images/posts/ia.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>PS Plus Extra: ya entraron Astro Bot y Mass Effect, y hay lista de salidas para enero</title>
-      <link>https://puntodespawn.com/posts/ps-plus-extra-diciembre-2026-astro-bot-mass-effect-salidas-enero.html</link>
-      <guid isPermaLink="true">https://puntodespawn.com/posts/ps-plus-extra-diciembre-2026-astro-bot-mass-effect-salidas-enero.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>El catálogo de diciembre está disponible desde el 15. Te dejamos los juegos, cuáles son solo Premium y los seis que se van el 19 de enero, con Resident Evil Village entre ellos.</description>
-      <media:content url="https://cdn.akamai.steamstatic.com/steam/apps/2384580/header.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
